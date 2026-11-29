@@ -3623,3 +3623,16 @@ body {
     font-size: 0.85em;
     color: #51443d;
 }
+.about-card {
+    position: relative;
+    background: #fffdfb;
+    padding: 30px;
+    border-radius: 6px;
+    border: 1px solid #e8ded6;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.about-card-decoration {
+    display: none;
+}
