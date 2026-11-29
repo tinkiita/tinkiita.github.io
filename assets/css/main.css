@@ -3069,18 +3069,18 @@ input, select, textarea {
 
 	}
 
-		/*MI NUEVO CODIGO*/
-		/* BANNER PERSONALIZADO */
+/* MI NUEVO CÓDIGO: BANNER PERSONALIZADO */
 
 #header-wrapper {
-    padding: 0;
+    padding: 0 !important;
 }
 
 .homepage #header-wrapper {
-    padding: 0;
+    padding: 0 !important;
 }
 
 #banner {
+    display: block;
     width: 100%;
     margin: 0;
     padding: 0;
@@ -3089,11 +3089,10 @@ input, select, textarea {
 #banner img {
     display: block;
     width: 100%;
+    max-width: 100%;
     height: auto;
     margin: 0;
 }
-
-/* NAVEGACIÓN DEBAJO DEL BANNER */
 
 #header {
     width: 100%;
@@ -3101,6 +3100,7 @@ input, select, textarea {
 }
 
 #nav {
+    display: block;
     position: relative;
     top: auto;
     left: auto;
