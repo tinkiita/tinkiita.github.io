@@ -3066,5 +3066,43 @@ input, select, textarea {
 			#footer header.major {
 				margin-bottom: 1em;
 			}
+		/*MI NUEVO CODIGO*/
+		/* BANNER PERSONALIZADO */
+
+#header-wrapper {
+    padding: 0;
+}
+
+.homepage #header-wrapper {
+    padding: 0;
+}
+
+#banner {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+#banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+/* NAVEGACIÓN DEBAJO DEL BANNER */
+
+#header {
+    width: 100%;
+    max-width: 100%;
+}
+
+#nav {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin: 0;
+    width: 100%;
+}
 
 	}
