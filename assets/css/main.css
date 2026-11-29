@@ -3321,21 +3321,6 @@ input, select, textarea {
 }
 
 
-
-/* =========================
-   GALERÍA DE EVENTOS
-========================= */
-
-.about-gallery {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-template-rows: repeat(4, 145px);
-    gap: 14px;
-    width: 100%;
-}
-
-
-
 /* =========================
    GALERÍA DE EVENTOS
 ========================= */
@@ -3419,32 +3404,6 @@ input, select, textarea {
 }
 
 /* =========================
-   EFECTO HOVER
-========================= */
-
-.gallery-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(41, 43, 56, 0.72);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    color: white;
-    text-align: center;
-    padding: 12px;
-}
-
-.gallery-item:hover .gallery-overlay {
-    opacity: 1;
-}
-
-.gallery-item:hover img {
-    transform: scale(1.07);
-}
-
-/* =========================
    RESPONSIVE
 ========================= */
 
@@ -3502,49 +3461,83 @@ input, select, textarea {
     }
 }
 
+
 /* =========================
-   EFECTO HOVER - GALERÍA
+   NUEVO HOVER GALERÍA
 ========================= */
 
 .about-gallery .gallery-item {
     position: relative;
     overflow: hidden;
-    isolation: isolate;
+    border-radius: 12px;
+    cursor: pointer;
 }
 
+/* Imagen */
 .about-gallery .gallery-item img {
-    position: relative;
-    z-index: 1;
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.4s ease;
+    transition: transform 0.5s ease, filter 0.5s ease;
 }
 
-.about-gallery .gallery-item .gallery-overlay {
+/* Capa oscura */
+.about-gallery .gallery-overlay {
     position: absolute;
     inset: 0;
     z-index: 2;
     display: flex;
     justify-content: center;
-    align-items: center;
-    background: rgba(41, 43, 56, 0.72);
-    color: white;
-    text-align: center;
-    padding: 12px;
+    align-items: flex-end;
+    padding: 22px;
+    background: linear-gradient(
+        to top,
+        rgba(20, 20, 30, 0.85),
+        rgba(20, 20, 30, 0.05)
+    );
     opacity: 0;
+    transition: opacity 0.4s ease;
     pointer-events: none;
-    transition: opacity 0.3s ease;
+}
+
+/* Nombre del evento */
+.about-gallery .gallery-overlay span {
+    color: #ffffff;
+    font-size: 1.1em;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.3;
+    transform: translateY(20px);
+    opacity: 0;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* Activación del hover */
+.about-gallery .gallery-item:hover img {
+    transform: scale(1.08);
+    filter: brightness(0.75);
 }
 
 .about-gallery .gallery-item:hover .gallery-overlay {
     opacity: 1;
 }
 
-.about-gallery .gallery-item:hover img {
-    transform: scale(1.07);
+.about-gallery .gallery-item:hover .gallery-overlay span {
+    transform: translateY(0);
+    opacity: 1;
 }
+
+/* Accesibilidad: dispositivos táctiles y teclado */
+.about-gallery .gallery-item:focus-within .gallery-overlay {
+    opacity: 1;
+}
+
+.about-gallery .gallery-item:focus-within .gallery-overlay span {
+    transform: translateY(0);
+    opacity: 1;
+}
+
 
 /*AMPLIAR SECCIÓN SOBRE MÍ*/
 
