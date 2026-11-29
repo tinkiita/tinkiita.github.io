@@ -3641,7 +3641,7 @@ input, select, textarea {
 /* Hacer que la tarjeta ocupe toda la altura disponible */
 .about-section .about-info,
 .about-section .about-card {
-    height: 80%;
+    height: 95%;
 }
 
 /* Reducir un poco los espacios interiores */
