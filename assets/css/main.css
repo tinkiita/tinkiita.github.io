@@ -3630,3 +3630,22 @@ input, select, textarea {
         column-gap: 25px !important;
     }
 }
+
+/*REDISTRIBUCIÓN DE SOBRE MÍ*/
+/* AJUSTAR PROPORCIONES DE SOBRE MÍ Y GALERÍA */
+.about-section .about-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) !important;
+    align-items: stretch;
+    gap: 35px;
+}
+
+/* Hacer que la tarjeta ocupe toda la altura disponible */
+.about-section .about-info,
+.about-section .about-card {
+    height: 100%;
+}
+
+/* Reducir un poco los espacios interiores */
+.about-section .about-card {
+    padding: 25px;
+}
