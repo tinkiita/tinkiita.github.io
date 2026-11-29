@@ -3559,3 +3559,67 @@ body {
     width: 100%;
     min-width: 0;
 }
+
+/*TITULO*/
+.about-title {
+    margin-bottom: 35px;
+    width: 100%;
+}
+
+.about-title h2 {
+    font-size: 2.4em;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 0;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #c9a995;
+    display: inline-block;
+    min-width: 220px;
+}
+
+.about-title h2 span {
+    color: #b98269;
+}
+
+/*MI FOTO*/
+.about-profile {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.about-profile img {
+    width: 220px !important;
+    height: 220px !important;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 8px !important;
+    display: block;
+}
+
+/*APARTADO SOFTWARE*/
+.about-software {
+    margin-top: 25px;
+}
+
+.about-software h3 {
+    font-size: 1em;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+    color: #806b60;
+}
+
+.software-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.software-list span {
+    padding: 7px 12px;
+    background: #f3ece7;
+    border: 1px solid #e4d7ce;
+    border-radius: 4px;
+    font-size: 0.85em;
+    color: #51443d;
+}
