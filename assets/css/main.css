@@ -3113,3 +3113,31 @@ body {
 body {
     background-color: yellow !important;
 }
+
+/*NAVEGACIÓN*/
+#nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#nav ul li {
+    display: inline-block;
+}
+
+#nav ul li a {
+    display: block;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+#nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    transform: translateY(-3px);
+}
