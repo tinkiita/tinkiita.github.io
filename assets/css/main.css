@@ -3618,10 +3618,15 @@ input, select, textarea {
     padding: 0 4px;
 }
 
-/*MARGEN AÑADIDO*/
-.about-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    align-items: start;
+/* MARGEN AÑADIDO */
+
+.about-section .about-layout {
+    column-gap: 75px !important;
+}
+
+/* En pantallas más pequeñas */
+@media screen and (max-width: 980px) {
+    .about-section .about-layout {
+        column-gap: 25px !important;
+    }
 }
