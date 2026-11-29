@@ -3107,13 +3107,6 @@ input, select, textarea {
     margin: 0;
     width: 100%;
 }
-body {
-    outline: 8px solid red !important;
-}
-body {
-    background-color: yellow !important;
-}
-
 /* BARRA DE NAVEGACIÓN  */
 
 #header {
@@ -3581,58 +3574,49 @@ body {
     color: #b98269;
 }
 
-/*MI FOTO*/
+/* MI FOTO */
 .about-profile {
-    width: 100%;
-    margin-bottom: 25px;
+    width: 185px;
+    height: 185px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    padding: 6px;
+    border: 2px solid #d47768;
+    box-sizing: border-box;
 }
 
 .about-profile img {
-    width: 220px !important;
-    height: 220px !important;
-    max-width: 100%;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
     object-fit: cover;
-    border-radius: 8px !important;
+    border-radius: 50% !important;
     display: block;
 }
 
 /*APARTADO SOFTWARE*/
 .about-software {
     margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #e8ded6;
 }
 
 .about-software h3 {
-    font-size: 1em;
+    font-size: 0.75em;
     text-transform: uppercase;
-    letter-spacing: 1.5px;
-    margin-bottom: 12px;
-    color: #806b60;
+    letter-spacing: 2px;
+    color: #b8796d;
+    margin-bottom: 10px;
 }
 
-.software-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.software-list span {
-    padding: 7px 12px;
-    background: #f3ece7;
-    border: 1px solid #e4d7ce;
-    border-radius: 4px;
-    font-size: 0.85em;
+.about-software p {
+    font-size: 0.95em;
+    line-height: 2;
     color: #51443d;
-}
-.about-card {
-    position: relative;
-    background: #fffdfb;
-    padding: 30px;
-    border-radius: 6px;
-    border: 1px solid #e8ded6;
-    box-shadow: none;
-    overflow: hidden;
+    margin: 0;
 }
 
-.about-card-decoration {
-    display: none;
+.about-software p span {
+    color: #d47768;
+    padding: 0 4px;
 }
