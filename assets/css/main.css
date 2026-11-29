@@ -3532,10 +3532,10 @@ body {
 
 /* Ampliar y desplazar la sección Sobre mí */
 .about-section .container {
-    width: 96%;
-    max-width: 1600px;
-    margin-left: 5%;
-    margin-right: auto;
+    width: 92% !important;
+    max-width: 1600px !important;
+    margin-left: 4% !important;
+    margin-right: auto !important;
 }
 
 .about-layout {
