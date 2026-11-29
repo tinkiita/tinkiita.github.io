@@ -3455,43 +3455,44 @@ body {
     }
 
     .photo-1 {
-        grid-column: 1 / 3;
-        grid-row: 1 / 3;
-    }
+    grid-column: 1 / 4;
+    grid-row: 1 / 3;
+}
 
-    .photo-2 {
-        grid-column: 1 / 2;
-        grid-row: 3 / 4;
-    }
+.photo-2 {
+    grid-column: 4 / 5;
+    grid-row: 1 / 2;
+}
 
-    .photo-3 {
-        grid-column: 2 / 3;
-        grid-row: 3 / 5;
-    }
+.photo-3 {
+    grid-column: 4 / 5;
+    grid-row: 2 / 4;
+}
 
-    .photo-4 {
-        grid-column: 1 / 2;
-        grid-row: 4 / 6;
-    }
+.photo-4 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 5;
+}
 
-    .photo-5 {
-        grid-column: 2 / 3;
-        grid-row: 5 / 6;
-    }
+.photo-5 {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+}
 
-    .photo-6 {
-        grid-column: 1 / 2;
-        grid-row: 6 / 7;
-    }
+.photo-6 {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+}
 
-    .photo-7 {
-        grid-column: 2 / 3;
-        grid-row: 6 / 7;
-    }
+.photo-7 {
+    grid-column: 3 / 4;
+    grid-row: 3 / 5;
+}
 
-    .photo-8 {
-        display: none;
-    }
+.photo-8 {
+    grid-column: 4 / 5;
+    grid-row: 4 / 5;
+}
 }
 /* Corrección de la galería Sobre mí */
 .about-layout {
@@ -3527,3 +3528,34 @@ body {
     object-fit: cover;
 }
 
+/*AMPLIAR SECCIÓN SOBRE MÍ*/
+
+/* Ampliar y desplazar la sección Sobre mí */
+.about-section .container {
+    width: 96%;
+    max-width: 1600px;
+    margin-left: 2%;
+    margin-right: auto;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.65fr) minmax(0, 1.8fr);
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    min-width: 0;
+}
+
+.about-info {
+    min-width: 0;
+}
+
+.about-gallery {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(4, 170px);
+    gap: 14px;
+    width: 100%;
+    min-width: 0;
+}
