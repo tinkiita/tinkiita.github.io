@@ -3107,4 +3107,6 @@ input, select, textarea {
     margin: 0;
     width: 100%;
 }
-
+body {
+    outline: 8px solid red !important;
+}
