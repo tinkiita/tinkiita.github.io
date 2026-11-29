@@ -3541,11 +3541,10 @@ input, select, textarea {
 
 /*AMPLIAR SECCIÓN SOBRE MÍ*/
 
-/* Ampliar y desplazar la sección Sobre mí */
 .about-section .container {
     width: 92% !important;
     max-width: 1600px !important;
-    margin-left: 5% !important;
+    margin-left: 7% !important;
     margin-right: auto !important;
 }
 
@@ -3621,7 +3620,7 @@ input, select, textarea {
 /* MARGEN AÑADIDO */
 
 .about-section .about-layout {
-    column-gap: 175px !important;
+    column-gap: 75px !important;
 }
 
 /* En pantallas más pequeñas */
