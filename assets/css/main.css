@@ -3114,30 +3114,56 @@ body {
     background-color: yellow !important;
 }
 
-/*NAVEGACIÓN*/
-#nav ul {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 35px;
-    list-style: none;
-    margin: 0;
+/* BARRA DE NAVEGACIÓN  */
+
+#header {
+    width: 100%;
+    max-width: 100%;
     padding: 0;
 }
 
+#nav {
+    position: relative !important;
+    width: 100%;
+    height: auto !important;
+    line-height: normal !important;
+    margin: 0;
+    padding: 0;
+    background-image: none !important;
+    background-color: #292b38;
+}
+
+#nav ul {
+    display: flex !important;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    gap: 0 !important;
+}
+
 #nav ul li {
-    display: inline-block;
+    flex: 1;
+    margin: 0;
+    padding: 0;
+    text-align: center;
 }
 
 #nav ul li a {
     display: block;
-    padding: 8px 18px;
-    border-radius: 6px;
+    width: 100%;
+    padding: 22px 10px;
+    color: #ffffff !important;
+    background-color: #292b38;
     text-decoration: none;
-    transition: all 0.25s ease;
+    border-radius: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
+
+/* EFECTO HOVER */
+
 #nav ul li a:hover {
-    background-color: rgba(255, 255, 255, 0.25);
-    color: #ffffff;
-    transform: translateY(-3px);
+    background-color: #f08c89;
+    color: #292b38 !important;
+    transform: none;
 }
