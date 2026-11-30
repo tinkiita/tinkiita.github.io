@@ -3994,3 +3994,204 @@ input, select, textarea {
 .about-section .about-text strong {
     color: #092F55;
 }
+
+/* =========================================
+   AJUSTES FINALES - SOBRE MÍ
+========================================= */
+
+/* FUENTE EXCLUSIVA PARA LOS PÁRRAFOS */
+@font-face {
+    font-family: 'Chopra Extended';
+    src: url('../webfonts/Chopra Extended.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.about-section .about-text p {
+    font-family: 'Chopra Extended', sans-serif;
+    color: #393541;
+}
+
+/* DISTRIBUCIÓN DE LA TARJETA */
+.about-section .about-card {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    grid-template-areas:
+        "foto intro"
+        "segundo segundo"
+        "herramientas herramientas"
+        "redes redes";
+    gap: 25px 30px;
+    align-items: center;
+    height: auto !important;
+    padding: 35px;
+}
+
+/* FOTO */
+.about-section .about-profile {
+    grid-area: foto;
+    width: 190px;
+    height: 190px;
+    margin: 0;
+}
+
+/* PERMITIR QUE LOS PÁRRAFOS SEAN ELEMENTOS DEL GRID */
+.about-section .about-text {
+    display: contents;
+}
+
+/* PRIMER PÁRRAFO */
+.about-section .about-text .about-intro {
+    grid-area: intro;
+    font-size: 1.25em;
+    line-height: 1.8;
+    text-align: left;
+    margin: 0;
+}
+
+/* SEGUNDO PÁRRAFO */
+.about-section .about-text .about-description {
+    grid-area: segundo;
+    width: 100%;
+    font-size: 1.15em;
+    line-height: 1.8;
+    text-align: left;
+    margin: 0;
+}
+
+/* NEGRITAS */
+.about-section .about-text strong {
+    color: #092F55;
+    font-weight: bold;
+}
+
+/* =========================================
+   HERRAMIENTAS EN UNA SOLA LÍNEA
+========================================= */
+
+.about-section .about-software {
+    grid-area: herramientas;
+    margin-top: 5px;
+    padding-top: 22px;
+    border-top: none;
+    position: relative;
+}
+
+/* Línea decorativa más corta */
+.about-section .about-software::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 2px;
+    background: #092F55;
+}
+
+.about-section .about-software h3 {
+    font-family: 'MadeTommy', sans-serif;
+    font-size: 1.1em;
+    color: #092F55;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.about-section .tool-list {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0;
+    white-space: nowrap;
+}
+
+.about-section .tool-tag {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    background: none;
+    border: none;
+    border-radius: 0;
+    color: #092F55;
+    font-size: 0.95em;
+    font-weight: 800;
+    box-shadow: none;
+    transform: none;
+}
+
+.about-section .tool-tag:not(:last-child)::after {
+    content: " · ";
+    padding: 0 5px;
+    color: #d47768;
+}
+
+.about-section .tool-tag:hover {
+    background: none;
+    color: #d47768;
+    transform: none;
+    box-shadow: none;
+}
+
+/* =========================================
+   REDES SOCIALES Y SEPARADOR
+========================================= */
+
+.about-section .about-socials {
+    grid-area: redes;
+    position: relative;
+    border-top: none;
+    padding-top: 22px;
+}
+
+.about-section .about-socials::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 2px;
+    background: #092F55;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 700px) {
+    .about-section .about-card {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "foto"
+            "intro"
+            "segundo"
+            "herramientas"
+            "redes";
+        padding: 25px;
+        gap: 22px;
+    }
+
+    .about-section .about-profile {
+        margin: 0 auto;
+        width: 165px;
+        height: 165px;
+    }
+
+    .about-section .about-text .about-intro,
+    .about-section .about-text .about-description {
+        font-size: 1.05em;
+        line-height: 1.7;
+    }
+
+    .about-section .tool-list {
+        flex-wrap: wrap;
+        white-space: normal;
+        row-gap: 8px;
+    }
+
+    .about-section .about-socials {
+        flex-direction: column;
+    }
+
+    .about-section .about-socials a {
+        width: 100%;
+    }
+}
