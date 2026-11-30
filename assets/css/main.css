@@ -3722,7 +3722,7 @@ input, select, textarea {
     color: #F2EDE8 !important;
 }
 #nav ul li a:hover {
-    background: #D8C9ED !important;
+    background: #98C0C0 !important;
     color: #000000 !important;
 
     transform: scale(1.04);
@@ -3730,7 +3730,7 @@ input, select, textarea {
     z-index: 1;
 
     box-shadow:
-        0 0 8px #C8B0E8,
+        0 0 8px #678787,
         0 0 18px rgba(200, 176, 232, 0.7);
 
     transition: all 0.3s ease;
