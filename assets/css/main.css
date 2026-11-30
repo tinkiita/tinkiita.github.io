@@ -4195,3 +4195,15 @@ input, select, textarea {
         width: 100%;
     }
 }
+
+/* Tamaño uniforme para los textos de Sobre mí */
+.about-section .about-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: normal;
+}
+
+/* Mantener las palabras destacadas en negrita */
+.about-section .about-text strong {
+    font-weight: bold;
+}
