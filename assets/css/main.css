@@ -3900,38 +3900,6 @@ input, select, textarea {
         width: 100%;
     }
 }
-/* =================================
-   AJUSTE DE TAMAÑO Y ANCHO DEL TEXTO
-================================= */
-
-/* Texto al lado de la foto */
-.about-section .about-text .about-intro {
-    font-size: 1.35em;
-    line-height: 1.75;
-    text-align: left;
-}
-
-/* Segundo párrafo: ocupa todo el ancho */
-.about-section .about-text .about-description {
-    width: 100%;
-    font-size: 1.25em;
-    line-height: 1.8;
-    text-align: left;
-}
-
-/* Evita que el texto quede demasiado estrecho */
-.about-section .about-card {
-    grid-template-columns: 200px minmax(0, 1fr);
-}
-
-/* En pantallas pequeñas */
-@media screen and (max-width: 700px) {
-    .about-section .about-text .about-intro,
-    .about-section .about-text .about-description {
-        font-size: 1.1em;
-        line-height: 1.7;
-    }
-}
 
 /* =================================
    SOBRE MÍ - PALETA Y DECORACIÓN FINAL
