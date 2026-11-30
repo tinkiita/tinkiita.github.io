@@ -3743,17 +3743,18 @@ input, select, textarea {
     text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
 }
 
-/*TARJETA*/
 /* =================================
-   SOBRE MÍ - NUEVA DISTRIBUCIÓN
+   SOBRE MÍ - DISTRIBUCIÓN ACTUALIZADA
 ================================= */
 
-/* Distribución interior de la tarjeta */
 .about-section .about-card {
     display: grid;
+
     grid-template-columns: 200px minmax(0, 1fr);
+
     grid-template-areas:
-        "foto texto"
+        "foto intro"
+        "segundo segundo"
         "herramientas herramientas"
         "redes redes";
 
@@ -3776,27 +3777,31 @@ input, select, textarea {
     box-shadow: 0 0 0 5px rgba(200, 176, 232, 0.18);
 }
 
-.about-section .about-profile img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 50%;
+/* TEXTO: permitimos que los párrafos ocupen sus propias áreas */
+.about-section .about-text {
+    display: contents;
 }
 
-/* TEXTO */
-.about-section .about-text {
-    grid-area: texto;
+.about-section .about-text .about-intro {
+    grid-area: intro;
     font-size: 1.15em;
     line-height: 1.8;
     color: #393541;
+    margin: 0;
 }
 
-.about-section .about-text p {
-    margin-bottom: 16px;
+.about-section .about-text .about-description {
+    grid-area: segundo;
+    font-size: 1.15em;
+    line-height: 1.8;
+    color: #393541;
+    margin: 0;
 }
 
-.about-section .about-text p:last-child {
-    margin-bottom: 0;
+/* NEGRITAS */
+.about-section .about-text strong {
+    font-weight: 800;
+    color: #292b38;
 }
 
 /* HERRAMIENTAS */
@@ -3804,7 +3809,7 @@ input, select, textarea {
     grid-area: herramientas;
     margin-top: 5px;
     padding-top: 22px;
-    border-top: 1px solid #e5d9f3;
+    border-top: 2px solid #C8B0E8;
 }
 
 .about-section .about-software h3 {
@@ -3848,6 +3853,8 @@ input, select, textarea {
     flex-wrap: wrap;
     gap: 12px;
     margin-top: 0;
+    padding-top: 22px;
+    border-top: 2px solid #C8B0E8;
 }
 
 .about-section .about-socials a {
@@ -3856,17 +3863,17 @@ input, select, textarea {
     min-width: 130px;
     margin: 0;
 }
-/* =================================
-   SOBRE MÍ - RESPONSIVE
-================================= */
 
+/* MÓVILES */
 @media screen and (max-width: 700px) {
 
     .about-section .about-card {
         grid-template-columns: 1fr;
+
         grid-template-areas:
             "foto"
-            "texto"
+            "intro"
+            "segundo"
             "herramientas"
             "redes";
 
@@ -3880,7 +3887,8 @@ input, select, textarea {
         height: 165px;
     }
 
-    .about-section .about-text {
+    .about-section .about-text .about-intro,
+    .about-section .about-text .about-description {
         font-size: 1.05em;
     }
 
