@@ -3714,7 +3714,7 @@ input, select, textarea {
         linear-gradient(
             135deg,
             #FF0000,
-            #A000FF,
+            #BC0D72,
             #C8B0E8,
             #FF0000
         ) border-box !important;
@@ -3722,7 +3722,7 @@ input, select, textarea {
     color: #F2EDE8 !important;
 }
 #nav ul li a:hover {
-    background: #C8B0E8 !important;
+    background: #D8C9ED !important;
     color: #000000 !important;
 
     transform: scale(1.04);
