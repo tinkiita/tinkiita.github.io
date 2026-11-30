@@ -3691,3 +3691,54 @@ input, select, textarea {
     font-family: 'MadeTommy', sans-serif;
     font-weight: 900;
 }
+/*PRUEBA*/
+/* BARRA DE NAVEGACIÓN: ESTILO NEÓN */
+
+#nav {
+    background: linear-gradient(
+        90deg,
+        #000000,
+        #16091f,
+        #000000
+    ) !important;
+
+    box-shadow:
+        0 0 8px rgba(255, 0, 0, 0.35),
+        0 4px 15px rgba(200, 176, 232, 0.15);
+}
+#nav ul li a {
+    border: 1px solid transparent !important;
+
+    background:
+        linear-gradient(#080808, #080808) padding-box,
+        linear-gradient(
+            135deg,
+            #FF0000,
+            #A000FF,
+            #C8B0E8,
+            #FF0000
+        ) border-box !important;
+
+    color: #F2EDE8 !important;
+}
+#nav ul li a:hover {
+    background: #C8B0E8 !important;
+    color: #000000 !important;
+
+    transform: scale(1.04);
+    position: relative;
+    z-index: 1;
+
+    box-shadow:
+        0 0 8px #C8B0E8,
+        0 0 18px rgba(200, 176, 232, 0.7);
+
+    transition: all 0.3s ease;
+}
+#nav ul li a {
+    transition: all 0.3s ease;
+}
+
+#nav ul li a:hover {
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
