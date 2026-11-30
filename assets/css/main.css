@@ -3932,3 +3932,65 @@ input, select, textarea {
         line-height: 1.7;
     }
 }
+
+/* =================================
+   SOBRE MÍ - PALETA Y DECORACIÓN FINAL
+================================= */
+
+/* FONDO DE LA SECCIÓN */
+.about-section {
+    background-color: #98C5C5 !important;
+}
+
+/* TARJETA PRINCIPAL */
+.about-section .about-card {
+    border: 2px solid #092F55;
+    border-radius: 22px;
+    box-shadow:
+        0 8px 0 rgba(9, 47, 85, 0.12),
+        0 12px 30px rgba(9, 47, 85, 0.12);
+    position: relative;
+}
+
+/* DETALLE DECORATIVO EN LA ESQUINA */
+.about-section .about-card::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 35px;
+    height: 35px;
+    border-top: 3px solid #092F55;
+    border-left: 3px solid #092F55;
+    border-radius: 8px 0 0 0;
+    pointer-events: none;
+}
+
+/* FOTO DE PERFIL */
+.about-section .about-profile {
+    border: 4px solid #092F55;
+    box-shadow:
+        0 0 0 6px rgba(9, 47, 85, 0.12),
+        5px 5px 0 #C8B0E8;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-section .about-profile:hover {
+    transform: rotate(-3deg) scale(1.03);
+}
+
+/* SEPARADORES */
+.about-section .about-software,
+.about-section .about-socials {
+    border-color: #092F55;
+}
+
+/* TÍTULO DE HERRAMIENTAS */
+.about-section .about-software h3 {
+    color: #092F55;
+}
+
+/* PALABRAS DESTACADAS */
+.about-section .about-text strong {
+    color: #092F55;
+}
