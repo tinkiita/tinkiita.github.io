@@ -4207,3 +4207,23 @@ input, select, textarea {
 .about-section .about-text strong {
     font-weight: bold;
 }
+/* Tarjeta Sobre mí: sin contorno completo */
+.about-section .about-card {
+    border: none;
+    outline: none;
+    box-shadow: none;
+
+    position: relative;
+}
+
+/* Línea decorativa únicamente a la derecha */
+.about-section .about-card::after {
+    content: "";
+    position: absolute;
+    top: 20px;
+    right: -10px;
+    width: 3px;
+    height: calc(100% - 40px);
+    background: #092F55;
+    border-radius: 3px;
+}
