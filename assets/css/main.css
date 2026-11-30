@@ -3742,3 +3742,153 @@ input, select, textarea {
 #nav ul li a:hover {
     text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
 }
+
+/*TARJETA*/
+/* =================================
+   SOBRE MÍ - NUEVA DISTRIBUCIÓN
+================================= */
+
+/* Distribución interior de la tarjeta */
+.about-section .about-card {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    grid-template-areas:
+        "foto texto"
+        "herramientas herramientas"
+        "redes redes";
+
+    gap: 25px 30px;
+    align-items: center;
+
+    height: auto !important;
+    padding: 35px;
+}
+
+/* FOTO */
+.about-section .about-profile {
+    grid-area: foto;
+    width: 190px;
+    height: 190px;
+    margin: 0;
+    padding: 6px;
+    border: 3px solid #C8B0E8;
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px rgba(200, 176, 232, 0.18);
+}
+
+.about-section .about-profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* TEXTO */
+.about-section .about-text {
+    grid-area: texto;
+    font-size: 1.15em;
+    line-height: 1.8;
+    color: #393541;
+}
+
+.about-section .about-text p {
+    margin-bottom: 16px;
+}
+
+.about-section .about-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* HERRAMIENTAS */
+.about-section .about-software {
+    grid-area: herramientas;
+    margin-top: 5px;
+    padding-top: 22px;
+    border-top: 1px solid #e5d9f3;
+}
+
+.about-section .about-software h3 {
+    font-family: 'MadeTommy', sans-serif;
+    font-size: 1.15em;
+    color: #292b38;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.about-section .tool-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.about-section .tool-tag {
+    display: inline-block;
+    padding: 9px 15px;
+    background: #F3EDF9;
+    color: #49365f;
+    border: 1px solid #C8B0E8;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 800;
+    transition: all 0.25s ease;
+}
+
+.about-section .tool-tag:hover {
+    background: #C8B0E8;
+    color: #20172b;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(120, 80, 160, 0.2);
+}
+
+/* REDES SOCIALES */
+.about-section .about-socials {
+    grid-area: redes;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 0;
+}
+
+.about-section .about-socials a {
+    flex: 1;
+    justify-content: center;
+    min-width: 130px;
+    margin: 0;
+}
+/* =================================
+   SOBRE MÍ - RESPONSIVE
+================================= */
+
+@media screen and (max-width: 700px) {
+
+    .about-section .about-card {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "foto"
+            "texto"
+            "herramientas"
+            "redes";
+
+        padding: 25px;
+        gap: 22px;
+    }
+
+    .about-section .about-profile {
+        margin: 0 auto;
+        width: 165px;
+        height: 165px;
+    }
+
+    .about-section .about-text {
+        font-size: 1.05em;
+    }
+
+    .about-section .about-socials {
+        flex-direction: column;
+    }
+
+    .about-section .about-socials a {
+        width: 100%;
+    }
+}
