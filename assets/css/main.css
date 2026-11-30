@@ -3678,3 +3678,16 @@ input, select, textarea {
     position: relative;
     z-index: 1;
 }
+
+/* FUENTE NAVEGACIÓN */
+
+@font-face {
+    font-family: 'MadeTommy';
+    src: url('../webfonts/MADE TOMMY Black_PERSONAL USE.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
+#nav ul li a {
+    font-family: 'MadeTommy', sans-serif;
+    font-weight: 900;
+}
