@@ -3710,7 +3710,7 @@ input, select, textarea {
 .about-section .about-text .about-description {
     font-family: 'Chopra Extended', sans-serif !important;
 
-    font-size: clamp(15px, 1.15vw, 20px) !important;
+    font-size: clamp(15px, 1vw, 17px) !important;
     line-height: 1.7 !important;
 
     font-weight: normal;
