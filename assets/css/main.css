@@ -4372,3 +4372,215 @@ input, select, textarea {
 
     text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
 }
+
+
+/* =================================
+   SECCIÓN MIS JUEGOS
+================================= */
+
+.games-section {
+    background: #ffffff;
+    padding: 85px 0;
+    width: 100%;
+    overflow: hidden;
+}
+
+.games-container {
+    width: 92%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* TÍTULO */
+
+.games-heading {
+    font-family: 'MadeTommy', sans-serif;
+    font-size: clamp(28px, 3vw, 42px);
+    color: #092F55;
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+/* CARRUSEL */
+
+.games-carousel {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.games-track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 40px) / 3);
+    gap: 20px;
+    width: 100%;
+    min-width: 0;
+
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.games-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* CADA JUEGO */
+
+.game-card {
+    min-width: 0;
+    scroll-snap-align: start;
+    text-align: center;
+}
+
+/* TÍTULO DE CADA JUEGO */
+
+.game-title {
+    font-family: 'MadeTommy', sans-serif;
+    font-size: clamp(16px, 1.5vw, 21px);
+    color: #092F55;
+    min-height: 3em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 15px;
+}
+
+/* IMÁGENES */
+
+.game-image {
+    width: 100%;
+    aspect-ratio: 1080 / 1600;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.game-image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.23);
+}
+
+/* PREMIOS */
+
+.game-award {
+    min-height: 2.8em;
+    margin: 18px 0 12px;
+    color: #929292;
+    font-size: 0.85em;
+    font-style: italic;
+}
+
+.game-award.empty {
+    visibility: hidden;
+}
+
+/* ENLACES A PLATAFORMAS */
+
+.game-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.game-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    color: #092F55;
+    font-size: 0.85em;
+    text-decoration: none;
+
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.game-links a i {
+    font-size: 1.4em;
+}
+
+.game-links a:hover {
+    color: #d47768;
+    transform: translateY(-3px);
+}
+
+/* FLECHAS */
+
+.games-arrow {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #092F55;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.games-arrow:hover {
+    background: #98C0C0;
+    color: #092F55;
+}
+
+/* =================================
+   MÓVIL: JUEGOS EN VERTICAL
+================================= */
+
+@media screen and (max-width: 700px) {
+
+    .games-section {
+        padding: 55px 0;
+    }
+
+    .games-heading {
+        margin-bottom: 35px;
+    }
+
+    .games-carousel {
+        display: block;
+    }
+
+    .games-arrow {
+        display: none;
+    }
+
+    .games-track {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        overflow: visible;
+    }
+
+    .game-card {
+        width: 100%;
+    }
+
+    .game-title {
+        font-size: 20px;
+        min-height: auto;
+        margin-bottom: 15px;
+    }
+
+    .game-image {
+        width: min(100%, 430px);
+        margin: 0 auto;
+    }
+
+    .game-award {
+        margin-top: 15px;
+    }
+}
