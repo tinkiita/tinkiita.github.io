@@ -64,3 +64,47 @@
 				});
 
 })(jQuery);
+
+
+// Carrusel de la sección "MIS JUEGOS".
+jQuery(function($) {
+
+    var $track = $('.games-track');
+    var $next = $('.games-next');
+    var $prev = $('.games-prev');
+
+    // Comprobar que existe el carrusel en la página.
+    if (!$track.length) {
+        return;
+    }
+
+    function moveCarousel(direction) {
+
+        var $firstCard = $track.find('.game-card').first();
+
+        if (!$firstCard.length) {
+            return;
+        }
+
+        // Anchura de una tarjeta + separación entre tarjetas.
+        var cardWidth = $firstCard.outerWidth();
+        var gap = parseFloat($track.css('column-gap')) || 0;
+        var distance = cardWidth + gap;
+
+        $track[0].scrollBy({
+            left: direction * distance,
+            behavior: 'smooth'
+        });
+    }
+
+    // Flecha derecha: siguiente juego.
+    $next.on('click', function() {
+        moveCarousel(1);
+    });
+
+    // Flecha izquierda: juego anterior.
+    $prev.on('click', function() {
+        moveCarousel(-1);
+    });
+
+});
