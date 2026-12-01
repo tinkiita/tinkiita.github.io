@@ -4299,3 +4299,76 @@ input, select, textarea {
         height: 200px;
     }
 }
+
+/*BARRA DE NAVEGADOR*/
+
+/* =================================
+   BARRA DE NAVEGACIÓN - ESTILO NEÓN ORIGINAL
+================================= */
+
+/* Fuente de la navegación */
+@font-face {
+    font-family: 'MadeTommy';
+    src: url('../webfonts/MADE TOMMY Black_PERSONAL USE.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* Fondo de la barra */
+#nav {
+    background: linear-gradient(
+        90deg,
+        #000000,
+        #16091f,
+        #000000
+    ) !important;
+
+    box-shadow:
+        0 0 8px rgba(255, 0, 0, 0.35),
+        0 4px 15px rgba(200, 176, 232, 0.15);
+}
+
+/* Enlaces */
+#nav ul li a {
+    display: block;
+    width: 100%;
+    padding: 22px 10px;
+
+    font-family: 'MadeTommy', sans-serif;
+    font-weight: 900;
+    font-size: 1em;
+
+    color: #F2EDE8 !important;
+
+    border: 1px solid transparent !important;
+    border-radius: 0;
+    text-decoration: none;
+
+    background:
+        linear-gradient(#080808, #080808) padding-box,
+        linear-gradient(
+            135deg,
+            #FF0000,
+            #BC0D72,
+            #C8B0E8,
+            #FF0000
+        ) border-box !important;
+
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el ratón */
+#nav ul li a:hover {
+    background: #98C0C0 !important;
+    color: #000000 !important;
+
+    transform: scale(1.04);
+    position: relative;
+    z-index: 1;
+
+    box-shadow:
+        0 0 8px #678787,
+        0 0 18px rgba(200, 176, 232, 0.7);
+
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
