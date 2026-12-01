@@ -3539,147 +3539,14 @@ input, select, textarea {
 }
 
 
-/*AMPLIAR SECCIÓN SOBRE MÍ*/
+/* =========================================================
+   AJUSTES FINALES - SOBRE MÍ
+   ========================================================= */
 
-.about-section .container {
-    width: 92% !important;
-    max-width: 1600px !important;
-    margin-left: 7% !important;
-    margin-right: auto !important;
-}
 
-.about-layout {
-    display: grid;
-    grid-template-columns: minmax(260px, 0.65fr) minmax(0, 1.8fr);
-    align-items: center;
-    gap: 30px;
-    width: 100%;
-    min-width: 0;
-}
-
-.about-info {
-    min-width: 0;
-}
-
-.about-gallery {
-    display: grid !important;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-template-rows: repeat(4, 170px);
-    gap: 14px;
-    width: 100%;
-    min-width: 0;
-}
-
-/* MI FOTO */
-.about-profile {
-    width: 185px;
-    height: 185px;
-    margin: 0 auto 25px;
-    border-radius: 50%;
-    padding: 6px;
-    border: 2px solid #d47768;
-    box-sizing: border-box;
-}
-
-.about-profile img {
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    object-fit: cover;
-    border-radius: 50% !important;
-    display: block;
-}
-
-/*APARTADO SOFTWARE*/
-.about-software {
-    margin-top: 25px;
-    padding-top: 18px;
-    border-top: 1px solid #e8ded6;
-}
-
-.about-software h3 {
-    font-size: 0.75em;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    color: #b8796d;
-    margin-bottom: 10px;
-}
-
-.about-software p {
-    font-size: 0.95em;
-    line-height: 2;
-    color: #51443d;
-    margin: 0;
-}
-
-.about-software p span {
-    color: #d47768;
-    padding: 0 4px;
-}
-
-/* MARGEN AÑADIDO */
-
-.about-section .about-layout {
-    column-gap: 75px !important;
-}
-
-/* En pantallas más pequeñas */
-@media screen and (max-width: 980px) {
-    .about-section .about-layout {
-        column-gap: 25px !important;
-    }
-}
-
-/*REDISTRIBUCIÓN DE SOBRE MÍ*/
-/* AJUSTAR PROPORCIONES DE SOBRE MÍ Y GALERÍA */
-.about-section .about-layout {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) !important;
-    align-items: stretch;
-    gap: 35px;
-}
-
-/* Hacer que la tarjeta ocupe toda la altura disponible */
-.about-section .about-info,
-.about-section .about-card {
-    height: 95%;
-}
-
-/* Reducir un poco los espacios interiores */
-.about-section .about-card {
-    padding: 25px;
-}
-
-/*ESTILO NAVEGADOR*/
-
-/* ESTILO DE LOS ENLACES */
-
-#nav ul li a {
-    display: block;
-    width: 100%;
-    padding: 22px 10px;
-    color: #F2EDE8 !important;
-    background-color: #000000 !important;
-    border: 1px solid #FF0000 !important;
-    border-radius: 0;
-    text-decoration: none;
-    font-size: 1em;
-    font-weight: 600;
-    transition: background-color 0.3s ease,
-                color 0.3s ease,
-                transform 0.3s ease;
-}
-
-/* EFECTO HOVER */
-
-#nav ul li a:hover {
-    background-color: #C8B0E8 !important;
-    color: #000000 !important;
-    transform: scale(1.04);
-    position: relative;
-    z-index: 1;
-}
-
-/* FUENTE NAVEGACIÓN */
+/* =========================================================
+   FUENTES
+   ========================================================= */
 
 @font-face {
     font-family: 'MadeTommy';
@@ -3687,287 +3554,7 @@ input, select, textarea {
     font-weight: 900;
     font-style: normal;
 }
-#nav ul li a {
-    font-family: 'MadeTommy', sans-serif;
-    font-weight: 900;
-}
-/*PRUEBA*/
-/* BARRA DE NAVEGACIÓN: ESTILO NEÓN */
 
-#nav {
-    background: linear-gradient(
-        90deg,
-        #000000,
-        #16091f,
-        #000000
-    ) !important;
-
-    box-shadow:
-        0 0 8px rgba(255, 0, 0, 0.35),
-        0 4px 15px rgba(200, 176, 232, 0.15);
-}
-#nav ul li a {
-    border: 1px solid transparent !important;
-
-    background:
-        linear-gradient(#080808, #080808) padding-box,
-        linear-gradient(
-            135deg,
-            #FF0000,
-            #BC0D72,
-            #C8B0E8,
-            #FF0000
-        ) border-box !important;
-
-    color: #F2EDE8 !important;
-}
-#nav ul li a:hover {
-    background: #98C0C0 !important;
-    color: #000000 !important;
-
-    transform: scale(1.04);
-    position: relative;
-    z-index: 1;
-
-    box-shadow:
-        0 0 8px #678787,
-        0 0 18px rgba(200, 176, 232, 0.7);
-
-    transition: all 0.3s ease;
-}
-#nav ul li a {
-    transition: all 0.3s ease;
-}
-
-#nav ul li a:hover {
-    text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
-}
-
-/* =================================
-   SOBRE MÍ - DISTRIBUCIÓN ACTUALIZADA
-================================= */
-
-.about-section .about-card {
-    display: grid;
-
-    grid-template-columns: 200px minmax(0, 1fr);
-
-    grid-template-areas:
-        "foto intro"
-        "segundo segundo"
-        "herramientas herramientas"
-        "redes redes";
-
-    gap: 25px 30px;
-    align-items: center;
-
-    height: auto !important;
-    padding: 35px;
-}
-
-/* FOTO */
-.about-section .about-profile {
-    grid-area: foto;
-    width: 190px;
-    height: 190px;
-    margin: 0;
-    padding: 6px;
-    border: 3px solid #C8B0E8;
-    border-radius: 50%;
-    box-shadow: 0 0 0 5px rgba(200, 176, 232, 0.18);
-}
-
-/* TEXTO: permitimos que los párrafos ocupen sus propias áreas */
-.about-section .about-text {
-    display: contents;
-}
-
-.about-section .about-text .about-intro {
-    grid-area: intro;
-    font-size: 1.15em;
-    line-height: 1.8;
-    color: #393541;
-    margin: 0;
-}
-
-.about-section .about-text .about-description {
-    grid-area: segundo;
-    font-size: 1.15em;
-    line-height: 1.8;
-    color: #393541;
-    margin: 0;
-}
-
-/* NEGRITAS */
-.about-section .about-text strong {
-    font-weight: 800;
-    color: #292b38;
-}
-
-/* HERRAMIENTAS */
-.about-section .about-software {
-    grid-area: herramientas;
-    margin-top: 5px;
-    padding-top: 22px;
-    border-top: 2px solid #C8B0E8;
-}
-
-.about-section .about-software h3 {
-    font-family: 'MadeTommy', sans-serif;
-    font-size: 1.15em;
-    color: #292b38;
-    letter-spacing: 1px;
-    margin-bottom: 16px;
-}
-
-.about-section .tool-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.about-section .tool-tag {
-    display: inline-block;
-    padding: 9px 15px;
-    background: #F3EDF9;
-    color: #49365f;
-    border: 1px solid #C8B0E8;
-    border-radius: 8px;
-    font-size: 1em;
-    font-weight: 800;
-    transition: all 0.25s ease;
-}
-
-.about-section .tool-tag:hover {
-    background: #C8B0E8;
-    color: #20172b;
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(120, 80, 160, 0.2);
-}
-
-/* REDES SOCIALES */
-.about-section .about-socials {
-    grid-area: redes;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 0;
-    padding-top: 22px;
-    border-top: 2px solid #C8B0E8;
-}
-
-.about-section .about-socials a {
-    flex: 1;
-    justify-content: center;
-    min-width: 130px;
-    margin: 0;
-}
-
-/* MÓVILES */
-@media screen and (max-width: 700px) {
-
-    .about-section .about-card {
-        grid-template-columns: 1fr;
-
-        grid-template-areas:
-            "foto"
-            "intro"
-            "segundo"
-            "herramientas"
-            "redes";
-
-        padding: 25px;
-        gap: 22px;
-    }
-
-    .about-section .about-profile {
-        margin: 0 auto;
-        width: 165px;
-        height: 165px;
-    }
-
-    .about-section .about-text .about-intro,
-    .about-section .about-text .about-description {
-        font-size: 1.05em;
-    }
-
-    .about-section .about-socials {
-        flex-direction: column;
-    }
-
-    .about-section .about-socials a {
-        width: 100%;
-    }
-}
-
-/* =================================
-   SOBRE MÍ - PALETA Y DECORACIÓN FINAL
-================================= */
-
-/* FONDO DE LA SECCIÓN */
-.about-section {
-    background-color: C7E0E0 !important;
-}
-
-/* TARJETA PRINCIPAL */
-.about-section .about-card {
-    border: 2px solid #092F55;
-    border-radius: 22px;
-    box-shadow:
-        0 8px 0 rgba(9, 47, 85, 0.12),
-        0 12px 30px rgba(9, 47, 85, 0.12);
-    position: relative;
-}
-
-/* DETALLE DECORATIVO EN LA ESQUINA */
-.about-section .about-card::before {
-    content: "";
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    width: 35px;
-    height: 35px;
-    border-top: 3px solid #092F55;
-    border-left: 3px solid #092F55;
-    border-radius: 8px 0 0 0;
-    pointer-events: none;
-}
-
-/* FOTO DE PERFIL */
-.about-section .about-profile {
-    border: 4px solid #092F55;
-    box-shadow:
-        0 0 0 6px rgba(9, 47, 85, 0.12),
-        5px 5px 0 #C8B0E8;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.about-section .about-profile:hover {
-    transform: rotate(-3deg) scale(1.03);
-}
-
-/* SEPARADORES */
-.about-section .about-software,
-.about-section .about-socials {
-    border-color: #092F55;
-}
-
-/* TÍTULO DE HERRAMIENTAS */
-.about-section .about-software h3 {
-    color: #092F55;
-}
-
-/* PALABRAS DESTACADAS */
-.about-section .about-text strong {
-    color: #092F55;
-}
-
-/* =========================================
-   AJUSTES FINALES - SOBRE MÍ
-========================================= */
-
-/* FUENTE EXCLUSIVA PARA LOS PÁRRAFOS */
 @font-face {
     font-family: 'Chopra Extended';
     src: url('../webfonts/Chopra Extended.ttf') format('truetype');
@@ -3975,189 +3562,63 @@ input, select, textarea {
     font-style: normal;
 }
 
-/* DISTRIBUCIÓN DE LA TARJETA */
+
+/* =========================================================
+   CONTENEDOR DE SOBRE MÍ
+   ========================================================= */
+
+.about-section {
+    background-color: #C7E0E0 !important;
+}
+
+.about-section .container {
+    width: 100% !important;
+    max-width: 1600px !important;
+    margin: 0 auto !important;
+    padding-left: 4vw;
+    padding-right: 4vw;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   DISTRIBUCIÓN
+   ========================================================= */
+
+.about-section .about-layout {
+    display: grid;
+    grid-template-columns: minmax(280px, 1fr) minmax(0, 1.5fr);
+    gap: clamp(30px, 5vw, 75px);
+    align-items: stretch;
+    width: 100%;
+}
+
+
+/* =========================================================
+   TARJETA
+   ========================================================= */
+
 .about-section .about-card {
     display: grid;
+
     grid-template-columns: 200px minmax(0, 1fr);
+
     grid-template-areas:
         "foto intro"
         "segundo segundo"
         "herramientas herramientas"
         "redes redes";
+
     gap: 25px 30px;
     align-items: center;
-    height: auto !important;
-    padding: 35px;
-}
 
-/* FOTO */
-.about-section .about-profile {
-    grid-area: foto;
-    width: 190px;
-    height: 190px;
-    margin: 0;
-}
-
-/* PERMITIR QUE LOS PÁRRAFOS SEAN ELEMENTOS DEL GRID */
-.about-section .about-text {
-    display: contents;
-}
-
-/* PRIMER PÁRRAFO */
-.about-section .about-text .about-intro {
-    grid-area: intro;
-}
-
-/* SEGUNDO PÁRRAFO */
-.about-section .about-text .about-description {
-    grid-area: segundo;
     width: 100%;
-}
+    height: auto !important;
 
-/* NEGRITAS */
-.about-section .about-text strong {
-    color: #092F55;
-    font-weight: bold;
-}
+    padding: 35px;
 
-/* =========================================
-   HERRAMIENTAS EN UNA SOLA LÍNEA
-========================================= */
+    box-sizing: border-box;
 
-.about-section .about-software {
-    grid-area: herramientas;
-    margin-top: 5px;
-    padding-top: 22px;
-    border-top: none;
-    position: relative;
-}
-
-/* Línea decorativa más corta */
-.about-section .about-software::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 50%;
-    height: 2px;
-    background: #092F55;
-}
-
-.about-section .about-software h3 {
-    font-family: 'MadeTommy', sans-serif;
-    font-size: 1.1em;
-    color: #092F55;
-    letter-spacing: 1px;
-    margin-bottom: 12px;
-}
-
-.about-section .tool-list {
-    display: flex;
-    flex-wrap: nowrap;
-    align-items: center;
-    gap: 0;
-    white-space: nowrap;
-}
-
-.about-section .tool-tag {
-    display: inline;
-    padding: 0;
-    margin: 0;
-    background: none;
-    border: none;
-    border-radius: 0;
-    color: #092F55;
-    font-size: 0.95em;
-    font-weight: 800;
-    box-shadow: none;
-    transform: none;
-}
-
-.about-section .tool-tag:not(:last-child)::after {
-    content: " · ";
-    padding: 0 5px;
-    color: #d47768;
-}
-
-.about-section .tool-tag:hover {
-    background: none;
-    color: #d47768;
-    transform: none;
-    box-shadow: none;
-}
-
-/* =========================================
-   REDES SOCIALES Y SEPARADOR
-========================================= */
-
-.about-section .about-socials {
-    grid-area: redes;
-    position: relative;
-    border-top: none;
-    padding-top: 22px;
-}
-
-.about-section .about-socials::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 50%;
-    height: 2px;
-    background: #092F55;
-}
-
-/* =========================================
-   RESPONSIVE
-========================================= */
-
-@media screen and (max-width: 700px) {
-    .about-section .about-card {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "foto"
-            "intro"
-            "segundo"
-            "herramientas"
-            "redes";
-        padding: 25px;
-        gap: 22px;
-    }
-
-    .about-section .about-profile {
-        margin: 0 auto;
-        width: 165px;
-        height: 165px;
-    }
-
-    .about-section .about-text .about-intro,
-    .about-section .about-text .about-description {
-        font-size: 1.05em;
-        line-height: 1.7;
-    }
-
-    .about-section .tool-list {
-        flex-wrap: wrap;
-        white-space: normal;
-        row-gap: 8px;
-    }
-
-    .about-section .about-socials {
-        flex-direction: column;
-    }
-
-    .about-section .about-socials a {
-        width: 100%;
-    }
-}
-
-
-/* Mantener las palabras destacadas en negrita */
-.about-section .about-text strong {
-    font-weight: bold;
-}
-/* Tarjeta Sobre mí: sin contorno completo */
-.about-section .about-card {
     border: none;
     outline: none;
     box-shadow: none;
@@ -4165,25 +3626,676 @@ input, select, textarea {
     position: relative;
 }
 
-/* Línea decorativa únicamente a la derecha */
+
+/* Línea decorativa derecha */
+
 .about-section .about-card::after {
     content: "";
     position: absolute;
+
     top: 20px;
     right: -10px;
+
     width: 3px;
     height: calc(100% - 40px);
+
     background: #092F55;
+
     border-radius: 3px;
 }
-/* TIPOGRAFÍA DEFINITIVA DE LOS PÁRRAFOS */
-.about-section .about-card .about-text .about-intro,
-.about-section .about-card .about-text .about-description {
-    font-family: 'Chopra Extended', sans-serif !important;
-    font-size: 16px !important;
-    line-height: 1.6 !important;
-    font-weight: normal;
-    color: #393541;
-    text-align: left;
+
+
+/* =========================================================
+   FOTO DE PERFIL
+   ========================================================= */
+
+.about-section .about-profile {
+    grid-area: foto;
+
+    width: 190px;
+    height: 190px;
+
     margin: 0;
+    padding: 6px;
+
+    border: 4px solid #092F55;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 6px rgba(9, 47, 85, 0.12),
+        5px 5px 0 #C8B0E8;
+
+    box-sizing: border-box;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.about-section .about-profile img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+
+    object-fit: cover;
+
+    border-radius: 50% !important;
+
+    display: block;
+}
+
+.about-section .about-profile:hover {
+    transform: rotate(-3deg) scale(1.03);
+}
+
+
+/* =========================================================
+   TEXTO
+   ========================================================= */
+
+.about-section .about-text {
+    display: contents;
+}
+
+.about-section .about-text .about-intro {
+    grid-area: intro;
+}
+
+.about-section .about-text .about-description {
+    grid-area: segundo;
+    width: 100%;
+}
+
+.about-section .about-text .about-intro,
+.about-section .about-text .about-description {
+    font-family: 'Chopra Extended', sans-serif !important;
+
+    font-size: clamp(17px, 1.15vw, 20px) !important;
+    line-height: 1.7 !important;
+
+    font-weight: normal;
+
+    color: #393541;
+
+    text-align: left;
+
+    margin: 0;
+}
+
+.about-section .about-text strong {
+    color: #092F55;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   HERRAMIENTAS
+   ========================================================= */
+
+.about-section .about-software {
+    grid-area: herramientas;
+
+    width: 100%;
+    min-width: 0;
+
+    margin-top: 5px;
+    padding-top: 22px;
+
+    position: relative;
+}
+
+
+/* Línea decorativa */
+
+.about-section .about-software::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 50%;
+    height: 2px;
+
+    background: #092F55;
+}
+
+
+/* Título */
+
+.about-section .about-software h3 {
+    font-family: 'MadeTommy', sans-serif;
+
+    font-size: 1.1em;
+
+    color: #092F55;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 12px;
+}
+
+
+/* Lista de herramientas */
+
+.about-section .tool-list {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 6px 0;
+
+    width: 100%;
+
+    white-space: normal;
+
+    line-height: 1.7;
+}
+
+
+/* Herramientas */
+
+.about-section .tool-tag {
+    display: inline-block;
+
+    padding: 0;
+    margin: 0;
+
+    background: none;
+    border: none;
+    border-radius: 0;
+
+    color: #092F55;
+
+    font-size: 0.95em;
+
+    font-weight: 800;
+
+    box-shadow: none;
+
+    transform: none;
+
+    white-space: normal;
+}
+
+
+/* Separador */
+
+.about-section .tool-tag:not(:last-child)::after {
+    content: " · ";
+
+    padding: 0 5px;
+
+    color: #d47768;
+}
+
+
+/* Hover */
+
+.about-section .tool-tag:hover {
+    background: none;
+    color: #d47768;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   REDES SOCIALES
+   ========================================================= */
+
+.about-section .about-socials {
+    grid-area: redes;
+
+    display: flex;
+
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    width: 100%;
+
+    margin-top: 0;
+    padding-top: 22px;
+
+    position: relative;
+}
+
+
+/* Línea decorativa */
+
+.about-section .about-socials::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 50%;
+    height: 2px;
+
+    background: #092F55;
+}
+
+
+/* Botones */
+
+.about-section .about-socials a {
+    flex: 1;
+
+    min-width: 130px;
+
+    justify-content: center;
+
+    margin: 0;
+}
+
+
+/* =========================================================
+   GALERÍA
+   ========================================================= */
+
+.about-section .about-gallery {
+    display: grid !important;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    grid-template-rows: repeat(4, 170px);
+
+    gap: 14px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* Fotos */
+
+.about-section .gallery-item {
+    min-width: 0;
+    min-height: 0;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+}
+
+.about-section .gallery-item img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.5s ease,
+        filter 0.5s ease;
+}
+
+
+/* Distribución escritorio */
+
+.about-section .photo-1 {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+}
+
+.about-section .photo-2 {
+    grid-column: 3 / 5;
+    grid-row: 1 / 2;
+}
+
+.about-section .photo-3 {
+    grid-column: 3 / 5;
+    grid-row: 2 / 4;
+}
+
+.about-section .photo-4 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 5;
+}
+
+.about-section .photo-5 {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+}
+
+.about-section .photo-6 {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+}
+
+.about-section .photo-7 {
+    grid-column: 3 / 4;
+    grid-row: 4 / 5;
+}
+
+.about-section .photo-8 {
+    grid-column: 4 / 5;
+    grid-row: 4 / 5;
+}
+
+
+/* =========================================================
+   OVERLAY DE GALERÍA
+   ========================================================= */
+
+.about-section .gallery-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 2;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: flex-end;
+
+    padding: 22px;
+
+    background: linear-gradient(
+        to top,
+        rgba(20, 20, 30, 0.85),
+        rgba(20, 20, 30, 0.05)
+    );
+
+    opacity: 0;
+
+    transition: opacity 0.4s ease;
+
+    pointer-events: none;
+}
+
+.about-section .gallery-overlay span {
+    color: #ffffff;
+
+    font-size: 1.1em;
+
+    font-weight: 600;
+
+    text-align: center;
+
+    line-height: 1.3;
+
+    transform: translateY(20px);
+
+    opacity: 0;
+
+    transition:
+        transform 0.4s ease,
+        opacity 0.4s ease;
+}
+
+
+/* Hover */
+
+.about-section .gallery-item:hover img {
+    transform: scale(1.08);
+
+    filter: brightness(0.75);
+}
+
+.about-section .gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.about-section .gallery-item:hover .gallery-overlay span {
+    transform: translateY(0);
+
+    opacity: 1;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media screen and (max-width: 980px) {
+
+    .about-section .container {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .about-section .about-layout {
+        grid-template-columns:
+            minmax(250px, 0.9fr)
+            minmax(0, 1.3fr);
+
+        gap: 30px;
+    }
+
+    .about-section .about-text .about-intro,
+    .about-section .about-text .about-description {
+        font-size: 17px !important;
+    }
+
+    .about-section .about-gallery {
+        grid-template-rows: repeat(4, 130px);
+        gap: 10px;
+    }
+}
+
+
+/* =========================================================
+   MÓVIL
+   ========================================================= */
+
+@media screen and (max-width: 700px) {
+
+    /* CONTENEDOR */
+
+    .about-section {
+        padding: 50px 0 !important;
+    }
+
+    .about-section .container {
+        width: 100% !important;
+
+        padding-left: 18px;
+        padding-right: 18px;
+
+        margin: 0 auto !important;
+    }
+
+
+    /* DISTRIBUCIÓN */
+
+    .about-section .about-layout {
+        display: flex;
+
+        flex-direction: column;
+
+        width: 100%;
+
+        gap: 35px;
+    }
+
+
+    /* TARJETA */
+
+    .about-section .about-card {
+        width: 100%;
+
+        padding: 25px 20px !important;
+
+        box-sizing: border-box;
+
+        grid-template-columns: 1fr;
+
+        grid-template-areas:
+            "foto"
+            "intro"
+            "segundo"
+            "herramientas"
+            "redes";
+
+        gap: 22px;
+    }
+
+
+    /* FOTO */
+
+    .about-section .about-profile {
+        width: 165px;
+        height: 165px;
+
+        margin: 0 auto;
+    }
+
+
+    /* TEXTO */
+
+    .about-section .about-text .about-intro,
+    .about-section .about-text .about-description {
+        font-size: 17px !important;
+
+        line-height: 1.7 !important;
+    }
+
+
+    /* HERRAMIENTAS */
+
+    .about-section .about-software {
+        width: 100%;
+    }
+
+    .about-section .tool-list {
+        display: flex;
+
+        flex-wrap: wrap;
+
+        white-space: normal;
+
+        gap: 5px 0;
+
+        line-height: 1.7;
+    }
+
+    .about-section .tool-tag {
+        font-size: 16px;
+
+        white-space: normal;
+    }
+
+
+    /* REDES */
+
+    .about-section .about-socials {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+    .about-section .about-socials a {
+        width: 100%;
+
+        min-width: 0;
+
+        box-sizing: border-box;
+    }
+
+
+    /* =====================================================
+       GALERÍA MÓVIL
+       ===================================================== */
+
+    .about-section .about-gallery {
+        display: grid !important;
+
+        grid-template-columns: 1fr !important;
+
+        grid-template-rows: none !important;
+
+        gap: 12px;
+
+        width: 100%;
+    }
+
+
+    /* Cada foto ocupa todo el ancho */
+
+    .about-section .about-gallery .gallery-item {
+        grid-column: 1 !important;
+
+        grid-row: auto !important;
+
+        width: 100%;
+
+        height: 230px;
+    }
+
+
+    /* SOLO LAS 3 PRIMERAS */
+
+    .about-section .about-gallery .photo-1,
+    .about-section .about-gallery .photo-2,
+    .about-section .about-gallery .photo-3 {
+        display: block;
+    }
+
+
+    /* OCULTAR FOTOS 4-8 */
+
+    .about-section .about-gallery .photo-4,
+    .about-section .about-gallery .photo-5,
+    .about-section .about-gallery .photo-6,
+    .about-section .about-gallery .photo-7,
+    .about-section .about-gallery .photo-8 {
+        display: none !important;
+    }
+
+
+    /* IMÁGENES */
+
+    .about-section .about-gallery .gallery-item img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+    }
+}
+
+
+/* =========================================================
+   MÓVILES PEQUEÑOS
+   ========================================================= */
+
+@media screen and (max-width: 480px) {
+
+    .about-section .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .about-section .about-card {
+        padding: 22px 17px !important;
+    }
+
+    .about-section .about-text .about-intro,
+    .about-section .about-text .about-description {
+        font-size: 16px !important;
+    }
+
+    .about-section .about-profile {
+        width: 145px;
+        height: 145px;
+    }
+
+    .about-section .about-gallery .gallery-item {
+        height: 200px;
+    }
 }
