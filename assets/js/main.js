@@ -66,30 +66,46 @@
 })(jQuery);
 
 
-// Carrusel de MIS JUEGOS.
-jQuery(function($) {
-    var $track = $('.games-track');
 
-    if (!$track.length) return;
+// Carrusel de la sección "MIS JUEGOS".
+jQuery(function($) {
+
+    var $track = $('.games-track');
+    var $next = $('.games-next');
+    var $prev = $('.games-prev');
+
+    // Comprobar que existe el carrusel en la página.
+    if (!$track.length) {
+        return;
+    }
 
     function moveCarousel(direction) {
-        var $cards = $track.find('.game-card');
-        if (!$cards.length) return;
 
-        var cardWidth = $cards.first().outerWidth();
+        var $firstCard = $track.find('.game-card').first();
+
+        if (!$firstCard.length) {
+            return;
+        }
+
+        // Anchura de una tarjeta + separación entre tarjetas.
+        var cardWidth = $firstCard.outerWidth();
         var gap = parseFloat($track.css('column-gap')) || 0;
+        var distance = cardWidth + gap;
 
         $track[0].scrollBy({
-            left: direction * (cardWidth + gap),
+            left: direction * distance,
             behavior: 'smooth'
         });
     }
 
-    $('.game-next').on('click', function() {
+    // Flecha derecha: siguiente juego.
+    $next.on('click', function() {
         moveCarousel(1);
     });
 
-    $('.game-prev').on('click', function() {
+    // Flecha izquierda: juego anterior.
+    $prev.on('click', function() {
         moveCarousel(-1);
     });
+
 });
