@@ -4374,6 +4374,7 @@ input, select, textarea {
 }
 
 
+
 /* =================================
    SECCIÓN MIS JUEGOS
 ================================= */
@@ -4381,7 +4382,6 @@ input, select, textarea {
 .games-section {
     background: #ffffff;
     padding: 85px 0;
-    width: 100%;
     overflow: hidden;
 }
 
@@ -4395,28 +4395,30 @@ input, select, textarea {
 
 .games-heading {
     font-family: 'MadeTommy', sans-serif;
-    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 900;
+    font-size: clamp(30px, 4vw, 48px);
     color: #092F55;
     text-align: center;
-    margin-bottom: 55px;
+    margin-bottom: 45px;
 }
 
-/* CARRUSEL */
+/* CARRUSEL Y FLECHAS */
 
 .games-carousel {
-    display: flex;
+    display: grid;
+    grid-template-columns: 45px minmax(0, 1fr) 45px;
     align-items: center;
-    gap: 18px;
+    gap: 15px;
 }
+
+/* ZONA DESLIZABLE */
 
 .games-track {
     display: grid;
     grid-auto-flow: column;
     grid-auto-columns: calc((100% - 40px) / 3);
     gap: 20px;
-    width: 100%;
     min-width: 0;
-
     overflow-x: auto;
     scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
@@ -4427,57 +4429,44 @@ input, select, textarea {
     display: none;
 }
 
-/* CADA JUEGO */
+/* TARJETAS */
 
 .game-card {
     min-width: 0;
-    scroll-snap-align: start;
     text-align: center;
+    scroll-snap-align: start;
 }
-
-/* TÍTULO DE CADA JUEGO */
 
 .game-title {
     font-family: 'MadeTommy', sans-serif;
-    font-size: clamp(16px, 1.5vw, 21px);
+    font-size: 17px;
     color: #092F55;
-    min-height: 3em;
+    min-height: 2.8em;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin: 0 0 15px;
+    margin-bottom: 12px;
 }
 
-/* IMÁGENES */
+/* IMÁGENES HORIZONTALES */
 
 .game-image {
-    width: 100%;
-    aspect-ratio: 1080 / 1600;
-    overflow: hidden;
-    border-radius: 8px;
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.game-image img {
-    width: 100%;
-    height: 100%;
     display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
+    object-position: center;
+    border-radius: 9px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.18);
 }
 
-.game-image:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.23);
-}
-
-/* PREMIOS */
+/* TEXTO DE PREMIOS */
 
 .game-award {
-    min-height: 2.8em;
-    margin: 18px 0 12px;
-    color: #929292;
-    font-size: 0.85em;
+    min-height: 22px;
+    margin: 12px 0;
+    color: #888888;
+    font-size: 12px;
     font-style: italic;
 }
 
@@ -4485,59 +4474,59 @@ input, select, textarea {
     visibility: hidden;
 }
 
-/* ENLACES A PLATAFORMAS */
+/* ENLACES A TIENDAS */
 
 .game-links {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 12px;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    min-height: 35px;
 }
 
 .game-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-
     color: #092F55;
-    font-size: 0.85em;
     text-decoration: none;
-
-    transition: color 0.2s ease, transform 0.2s ease;
+    font-size: 13px;
+    transition: color 0.2s ease;
 }
 
 .game-links a i {
-    font-size: 1.4em;
+    font-size: 17px;
+    margin-right: 4px;
 }
 
 .game-links a:hover {
-    color: #d47768;
-    transform: translateY(-3px);
+    color: #BC0D72;
 }
 
 /* FLECHAS */
 
 .games-arrow {
-    flex-shrink: 0;
     width: 42px;
     height: 42px;
+    padding: 0;
     border: none;
     border-radius: 50%;
     background: #092F55;
-    color: white;
-    font-size: 18px;
+    color: #ffffff;
+    font-size: 19px;
     cursor: pointer;
-    transition: background 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .games-arrow:hover {
-    background: #98C0C0;
-    color: #092F55;
+    background: #BC0D72;
+    transform: scale(1.08);
 }
 
+
 /* =================================
-   MÓVIL: JUEGOS EN VERTICAL
+   MÓVIL: CUATRO JUEGOS EN VERTICAL
 ================================= */
 
 @media screen and (max-width: 700px) {
@@ -4547,7 +4536,7 @@ input, select, textarea {
     }
 
     .games-heading {
-        margin-bottom: 35px;
+        margin-bottom: 30px;
     }
 
     .games-carousel {
@@ -4561,7 +4550,7 @@ input, select, textarea {
     .games-track {
         display: flex;
         flex-direction: column;
-        gap: 50px;
+        gap: 45px;
         overflow: visible;
     }
 
@@ -4570,15 +4559,16 @@ input, select, textarea {
     }
 
     .game-title {
-        font-size: 20px;
-        min-height: auto;
-        margin-bottom: 15px;
+        min-height: 0;
+        margin-bottom: 12px;
     }
 
     .game-image {
-        width: min(100%, 430px);
-        margin: 0 auto;
+        width: 100%;
+        aspect-ratio: 16 / 9;
     }
+}
+
 
     .game-award {
         margin-top: 15px;
