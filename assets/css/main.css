@@ -4739,7 +4739,7 @@ input, select, textarea {
    ========================================= */
 
 .portfolio-item:hover {
-    transform: scale(1.12);
+    transform: scale(1.07);
     z-index: 20;
     box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
 	
