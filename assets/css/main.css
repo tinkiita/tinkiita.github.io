@@ -4642,3 +4642,40 @@ input, select, textarea {
         display: none;
     }
 }
+
+<!-- JUEGO 1 -->
+<article class="game-card">
+
+    <h3 class="game-title">NOMBRE DEL JUEGO 1</h3>
+
+    <!-- GALERÍA DE IMÁGENES -->
+    <div class="game-image-wrapper"
+         data-images='[
+            "images/IV interfaz2.png",
+            "images/raiders rise_final.png"
+         ]'>
+
+        <img class="game-image"
+             src="images/IV interfaz2.png"
+             alt="Imágenes del juego 1">
+
+        <button type="button" class="game-image-prev" aria-label="Imagen anterior">
+            &#10094;
+        </button>
+
+        <button type="button" class="game-image-next" aria-label="Imagen siguiente">
+            &#10095;
+        </button>
+
+    </div>
+
+    <!-- PREMIO -->
+    <p class="game-award">Primer puesto en GameJam</p>
+
+    <!-- ENLACES -->
+    <div class="game-links">
+        <a href="TU-ENLACE-DEL-JUEGO" target="_blank">Jugar</a>
+        <a href="TU-ENLACE-DE-VIDEO" target="_blank">Ver vídeo</a>
+    </div>
+
+</article>
