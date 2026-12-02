@@ -4587,7 +4587,7 @@ input, select, textarea {
     }
 }
 
-/* Flechas superpuestas en las imágenes de MIS JUEGOS */
+/* Contenedor de las imágenes de MIS JUEGOS */
 .game-image-wrapper {
     position: relative;
     width: 100%;
@@ -4600,82 +4600,44 @@ input, select, textarea {
     display: block;
 }
 
-.game-arrow {
+/* Flechas superpuestas en las imágenes */
+.game-image-prev,
+.game-image-next {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    z-index: 2;
+    z-index: 5;
 
-    width: 38px;
-    height: 38px;
+    width: 42px;
+    height: 55px;
     border: none;
-    border-radius: 50%;
+
+    background: rgba(40, 40, 40, 0.42);
+    color: rgba(255, 255, 255, 0.9);
+
+    font-size: 24px;
+    cursor: pointer;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    background: rgba(9, 47, 85, 0.8);
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.game-image-prev {
+    left: 0;
+    border-radius: 0 6px 6px 0;
+}
+
+.game-image-next {
+    right: 0;
+    border-radius: 6px 0 0 6px;
+}
+
+.game-image-prev:hover,
+.game-image-next:hover {
+    background: rgba(188, 13, 114, 0.85);
     color: #fff;
-    font-size: 17px;
-    cursor: pointer;
-
-    transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.game-prev {
-    left: 12px;
-}
-
-.game-next {
-    right: 12px;
-}
-
-.game-arrow:hover {
-    background: #BC0D72;
-    transform: translateY(-50%) scale(1.1);
-}
-
-/* En móvil se mantienen ocultas */
-@media screen and (max-width: 700px) {
-    .game-arrow {
-        display: none;
-    }
-}
-
-<!-- JUEGO 1 -->
-<article class="game-card">
-
-    <h3 class="game-title">NOMBRE DEL JUEGO 1</h3>
-
-    <!-- GALERÍA DE IMÁGENES -->
-    <div class="game-image-wrapper"
-         data-images='[
-            "images/IV interfaz2.png",
-            "images/raiders rise_final.png"
-         ]'>
-
-        <img class="game-image"
-             src="images/IV interfaz2.png"
-             alt="Imágenes del juego 1">
-
-        <button type="button" class="game-image-prev" aria-label="Imagen anterior">
-            &#10094;
-        </button>
-
-        <button type="button" class="game-image-next" aria-label="Imagen siguiente">
-            &#10095;
-        </button>
-
-    </div>
-
-    <!-- PREMIO -->
-    <p class="game-award">Primer puesto en GameJam</p>
-
-    <!-- ENLACES -->
-    <div class="game-links">
-        <a href="TU-ENLACE-DEL-JUEGO" target="_blank">Jugar</a>
-        <a href="TU-ENLACE-DE-VIDEO" target="_blank">Ver vídeo</a>
-    </div>
-
-</article>
