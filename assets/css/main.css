@@ -4515,42 +4515,28 @@ input, select, textarea {
 
 /* FLECHAS */
 
-/* Flechas del carrusel de juegos */
 .games-arrow {
-    width: 52px;
-    height: 52px;
-    min-width: 52px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: 2px solid #BC0D72;
-    border-radius: 50%;
-
-    background: #092F55;
-    color: #fff;
-
-    font-size: 22px;
-    font-weight: bold;
-
-    cursor: pointer;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-
+    /* Recuperar el estilo original de las flechas laterales */
+    width: auto;
+    height: auto;
+    min-width: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: #092F55;
+    font-size: 30px;
+    box-shadow: none;
     transition: all 0.3s ease;
 }
 
-/* Efecto al pasar el ratón */
 .games-arrow:hover {
-    background: #BC0D72;
-    border-color: #BC0D72;
-    color: #fff;
-
+    background: transparent;
+    border: none;
+    color: #BC0D72;
     transform: scale(1.15);
-    box-shadow: 0 5px 18px rgba(188, 13, 114, 0.4);
+    box-shadow: none;
 }
 
-/* Efecto al pulsar */
 .games-arrow:active {
     transform: scale(0.95);
 }
