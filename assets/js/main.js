@@ -67,17 +67,25 @@
 
 
 
-// Carrusel de la sección "MIS JUEGOS".
+// ======================================================
+// CARRUSEL GENERAL DE MIS JUEGOS
+// Y GALERÍAS INDIVIDUALES DE CADA JUEGO
+// ======================================================
+
 jQuery(function($) {
 
     var $track = $('.games-track');
     var $next = $('.games-next');
     var $prev = $('.games-prev');
 
-    // Comprobar que existe el carrusel en la página.
+    // Comprobar que existe la sección.
     if (!$track.length) {
         return;
     }
+
+    // --------------------------------------------------
+    // 1. CARRUSEL GENERAL: CAMBIAR DE JUEGO
+    // --------------------------------------------------
 
     function moveCarousel(direction) {
 
@@ -87,7 +95,6 @@ jQuery(function($) {
             return;
         }
 
-        // Anchura de una tarjeta + separación entre tarjetas.
         var cardWidth = $firstCard.outerWidth();
         var gap = parseFloat($track.css('column-gap')) || 0;
         var distance = cardWidth + gap;
@@ -98,14 +105,88 @@ jQuery(function($) {
         });
     }
 
-    // Flecha derecha: siguiente juego.
     $next.on('click', function() {
         moveCarousel(1);
     });
 
-    // Flecha izquierda: juego anterior.
     $prev.on('click', function() {
         moveCarousel(-1);
+    });
+
+
+    // --------------------------------------------------
+    // 2. GALERÍAS INDIVIDUALES DE CADA JUEGO
+    // --------------------------------------------------
+
+    $('.game-image-wrapper').each(function() {
+
+        var $wrapper = $(this);
+
+        // Obtener las imágenes de este juego.
+        var images = [];
+
+        try {
+            images = JSON.parse(
+                $wrapper.attr('data-images') || '[]'
+            );
+        } catch (error) {
+            console.error('Error al leer las imágenes:', error);
+        }
+
+        var $img = $wrapper.find('.game-image').first();
+
+        // Si no hay lista, conservar la imagen original.
+        if (!images.length) {
+            images = [$img.attr('src')];
+        }
+
+        // Índice de la imagen actual.
+        var currentIndex = images.indexOf($img.attr('src'));
+
+        if (currentIndex < 0) {
+            currentIndex = 0;
+            $img.attr('src', images[0]);
+        }
+
+        // Si solo hay una imagen, ocultar las flechas.
+        var $leftArrow = $wrapper.find('.game-prev');
+        var $rightArrow = $wrapper.find('.game-next');
+
+        if (images.length <= 1) {
+            $leftArrow.hide();
+            $rightArrow.hide();
+        }
+
+        // Función para mostrar una imagen.
+        function showImage(index) {
+
+            currentIndex = (
+                index + images.length
+            ) % images.length;
+
+            $img.attr('src', images[currentIndex]);
+        }
+
+        // Flecha izquierda: imagen anterior.
+        $leftArrow.on('click', function(event) {
+
+            event.preventDefault();
+            event.stopPropagation();
+
+            showImage(currentIndex - 1);
+
+        });
+
+        // Flecha derecha: imagen siguiente.
+        $rightArrow.on('click', function(event) {
+
+            event.preventDefault();
+            event.stopPropagation();
+
+            showImage(currentIndex + 1);
+
+        });
+
     });
 
 });
