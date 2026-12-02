@@ -4675,3 +4675,169 @@ input, select, textarea {
     }
 }
 
+
+/* =========================================
+   MI PORTFOLIO
+   ========================================= */
+
+.portfolio-section {
+    padding: 80px 0;
+    background: #092F55;
+    overflow: hidden;
+}
+
+.portfolio-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.portfolio-heading {
+    text-align: center;
+    color: #fff;
+    font-size: 2.5em;
+    margin-bottom: 45px;
+}
+
+/* GALERÍA */
+
+.portfolio-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 190px;
+    gap: 15px;
+    align-items: stretch;
+}
+
+/* IMÁGENES */
+
+.portfolio-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+
+    transition:
+        transform 0.45s ease,
+        filter 0.45s ease,
+        opacity 0.45s ease,
+        box-shadow 0.45s ease;
+
+    filter: brightness(1);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+/* DISTRIBUCIÓN */
+
+.portfolio-photo-1 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.portfolio-photo-2 {
+    grid-column: span 2;
+}
+
+.portfolio-photo-3 {
+    grid-column: span 1;
+    grid-row: span 2;
+}
+
+.portfolio-photo-4 {
+    grid-column: span 1;
+    grid-row: span 2;
+}
+
+.portfolio-photo-5 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.portfolio-photo-6 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+/* EFECTO HOVER */
+
+.portfolio-gallery {
+    transition: filter 0.4s ease;
+}
+
+.portfolio-gallery:hover .portfolio-item {
+    filter: brightness(0.35) blur(2px);
+    transform: scale(0.97);
+}
+
+.portfolio-gallery .portfolio-item:hover {
+    filter: brightness(1) blur(0);
+    transform: scale(1.07);
+    z-index: 5;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.04);
+}
+
+/* TABLET */
+
+@media screen and (max-width: 980px) {
+    .portfolio-gallery {
+        grid-auto-rows: 150px;
+        gap: 12px;
+    }
+}
+
+/* MÓVIL */
+
+@media screen and (max-width: 700px) {
+    .portfolio-section {
+        padding: 55px 0;
+    }
+
+    .portfolio-heading {
+        font-size: 2em;
+        margin-bottom: 30px;
+    }
+
+    .portfolio-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 150px;
+        gap: 10px;
+    }
+
+    .portfolio-photo-1,
+    .portfolio-photo-2,
+    .portfolio-photo-5,
+    .portfolio-photo-6 {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .portfolio-photo-3,
+    .portfolio-photo-4 {
+        grid-column: span 1;
+        grid-row: span 2;
+    }
+
+    /* En móvil no hay hover */
+    .portfolio-gallery:hover .portfolio-item {
+        filter: none;
+        transform: none;
+    }
+
+    .portfolio-gallery .portfolio-item:hover {
+        filter: none;
+        transform: none;
+    }
+}
+
+
