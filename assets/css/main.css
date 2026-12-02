@@ -4692,8 +4692,12 @@ input, select, textarea {
 .portfolio-gallery {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 600px));
-    gap: 33px;
+    justify-content: center;
+    justify-items: center;
+    gap: 30px;
     align-items: start;
+    width: 100%;
+    margin: 0 auto;
 }
 
 
