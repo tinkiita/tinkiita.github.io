@@ -4684,29 +4684,34 @@ input, select, textarea {
     margin-bottom: 45px;
 }
 
-/* GALERÍA */
+
+/* =========================================
+   GALERÍA
+   ========================================= */
 
 .portfolio-gallery {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-auto-rows: 190px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 15px;
     align-items: stretch;
 }
 
-/* IMÁGENES */
+
+/* =========================================
+   IMÁGENES
+   ========================================= */
 
 .portfolio-item {
     position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
     border-radius: 12px;
     cursor: pointer;
 
     transition:
-        transform 0.45s ease,
-        filter 0.45s ease,
-        opacity 0.45s ease,
-        box-shadow 0.45s ease;
+        filter 0.4s ease,
+        box-shadow 0.4s ease;
 
     filter: brightness(1);
 }
@@ -4715,74 +4720,54 @@ input, select, textarea {
     width: 100%;
     height: 100%;
     display: block;
-    object-fit: cover;
-    transition: transform 0.45s ease;
-}
 
-/* DISTRIBUCIÓN */
+    /* Mantiene la imagen completa sin deformarla */
+    object-fit: contain;
 
-.portfolio-photo-1 {
-    grid-column: span 2;
-    grid-row: span 2;
-}
+    /* Fondo para los espacios que puedan quedar */
+    background: #092F55;
 
-.portfolio-photo-2 {
-    grid-column: span 2;
-}
-
-.portfolio-photo-3 {
-    grid-column: span 1;
-    grid-row: span 2;
-}
-
-.portfolio-photo-4 {
-    grid-column: span 1;
-    grid-row: span 2;
-}
-
-.portfolio-photo-5 {
-    grid-column: span 2;
-    grid-row: span 2;
-}
-
-.portfolio-photo-6 {
-    grid-column: span 2;
-    grid-row: span 2;
-}
-
-/* EFECTO HOVER */
-
-.portfolio-gallery {
     transition: filter 0.4s ease;
 }
 
+
+/* =========================================
+   EFECTO HOVER
+   ========================================= */
+
+/* Oscurecer las demás fotos */
 .portfolio-gallery:hover .portfolio-item {
-    filter: brightness(0.35) blur(2px);
-    transform: scale(0.97);
+    filter: brightness(0.35);
 }
 
+/* Mantener iluminada la foto seleccionada */
 .portfolio-gallery .portfolio-item:hover {
-    filter: brightness(1) blur(0);
-    transform: scale(1.07);
+    filter: brightness(1);
     z-index: 5;
     box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
 }
 
-.portfolio-item:hover img {
-    transform: scale(1.04);
-}
 
-/* TABLET */
+/* =========================================
+   TABLET
+   ========================================= */
 
 @media screen and (max-width: 980px) {
+
     .portfolio-gallery {
-        grid-auto-rows: 150px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
+
 }
 
-/* MÓVIL */
+
+/* =========================================
+   MÓVIL
+   ========================================= */
+
 @media screen and (max-width: 700px) {
+
     .portfolio-section {
         padding: 55px 0;
     }
@@ -4795,34 +4780,32 @@ input, select, textarea {
     .portfolio-gallery {
         display: grid;
         grid-template-columns: 1fr;
-        grid-auto-rows: auto;
         gap: 15px;
     }
 
     .portfolio-item {
-        grid-column: 1 !important;
-        grid-row: auto !important;
-        aspect-ratio: 16 / 10;
-    }
-
-    .portfolio-item img {
         width: 100%;
-        height: 100%;
-        object-fit: cover;
+        aspect-ratio: 16 / 9;
     }
 
-    /* En móvil no hay efecto hover */
+    /* Mostrar solamente las 6 primeras fotos */
+    .portfolio-photo-7,
+    .portfolio-photo-8 {
+        display: none;
+    }
+
+    /* En móvil tampoco se aplica el efecto hover */
     .portfolio-gallery:hover .portfolio-item {
         filter: none;
-        transform: none;
+        box-shadow: none;
     }
 
     .portfolio-gallery .portfolio-item:hover {
         filter: none;
-        transform: none;
+        box-shadow: none;
     }
-}
 
+}
 /* TEXTO DE ROLES */
 
 .game-roles {
