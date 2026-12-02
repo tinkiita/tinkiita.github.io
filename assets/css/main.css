@@ -4477,7 +4477,7 @@ input, select, textarea {
     min-height: 0;
     margin: 8px 0 10px;
     color: #393541;
-    font-size: 18px;
+    font-size: 20px;
     font-style: italic;
 }
 
@@ -4828,7 +4828,7 @@ input, select, textarea {
 .game-roles {
     margin: 0 0 15px;
     color: #393541;
-    font-size: 16px;
+    font-size: 20px;
     font-style: italic;
     font-weight: normal;
     line-height: 1.5;
@@ -4890,7 +4890,20 @@ input, select, textarea {
     }
 
     .game-award {
-        font-size: 18px;
+        font-size: 20px;
     }
 }
 
+.game-image-prev,
+.game-image-next {
+    background-color: #555555 !important;
+    background: #555555 !important;
+    color: #ffffff !important;
+}
+
+.game-image-prev:hover,
+.game-image-next:hover {
+    background-color: #333333 !important;
+    background: #333333 !important;
+    color: #ffffff !important;
+}
