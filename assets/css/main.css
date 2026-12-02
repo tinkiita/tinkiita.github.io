@@ -4439,13 +4439,24 @@ input, select, textarea {
 
 .game-title {
     font-family: 'MadeTommy', sans-serif;
-    font-size: 17px;
-    color: #092F55;
+    font-size: 20px;
+    font-weight: 900;
+    color: #BC0D72;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+
     min-height: 2.8em;
     display: flex;
     align-items: center;
     justify-content: center;
+
     margin-bottom: 12px;
+
+    transition: color 0.3s ease;
+}
+
+.game-title:hover {
+    color: #092F55;
 }
 
 /* IMÁGENES HORIZONTALES */
@@ -4464,9 +4475,9 @@ input, select, textarea {
 
 .game-award {
     min-height: 22px;
-    margin: 12px 0;
+    margin: 15px 0;
     color: #888888;
-    font-size: 12px;
+    font-size: 16px;
     font-style: italic;
 }
 
@@ -4488,7 +4499,8 @@ input, select, textarea {
 .game-links a {
     color: #092F55;
     text-decoration: none;
-    font-size: 13px;
+    font-size: 17px;
+	font-weight: 600;
     transition: color 0.2s ease;
 }
 
