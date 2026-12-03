@@ -4888,7 +4888,7 @@ input, select, textarea {
 .contact-section {
     position: relative;
     width: 100%;
-    height: clamp(520px, 46.875vw, 900px);
+    min-height: 46.875vw;
     display: flex;
     align-items: center;
     justify-content: flex-start;
@@ -4896,7 +4896,7 @@ input, select, textarea {
     padding: 90px 8%;
     overflow: hidden;
 
-    background:
+    background-image:
         linear-gradient(
             90deg,
             rgba(15, 16, 28, 0.96) 0%,
@@ -4905,13 +4905,12 @@ input, select, textarea {
         ),
         url("../../images/fotos portfolio/reze long.png");
 
-    background-size: 100% 100%;
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
     color: #F2EDE8;
 }
-
 /* CONTENIDO: MITAD IZQUIERDA */
 
 .contact-content {
