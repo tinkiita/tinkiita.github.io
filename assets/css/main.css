@@ -4879,3 +4879,119 @@ input, select, textarea {
     background: #333333 !important;
     color: #ffffff !important;
 }
+
+
+/* =================================
+   SECCIÓN CONTACTO
+================================= */
+
+.contact-section {
+    position: relative;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    padding: 90px 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 16, 28, 0.96) 0%,
+            rgba(15, 16, 28, 0.82) 45%,
+            rgba(55, 39, 62, 0.35) 100%
+        ),
+        url("../../images/fotos portfolio/reze long.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #F2EDE8;
+}
+
+/* CONTENIDO: MITAD IZQUIERDA */
+
+.contact-content {
+    width: 50%;
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+/* TÍTULO */
+
+.contact-heading {
+    font-family: 'MadeTommy', sans-serif;
+    font-weight: 900;
+    font-size: clamp(38px, 5vw, 65px);
+    color: #F2EDE8;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* CORREO */
+
+.contact-email {
+    color: #F2EDE8;
+    font-size: clamp(17px, 2vw, 23px);
+    text-decoration: none;
+    border-bottom: 2px solid #37273E;
+    padding-bottom: 7px;
+    transition: all 0.3s ease;
+}
+
+.contact-email:hover {
+    color: #C8B0E8;
+    border-color: #C8B0E8;
+}
+
+/* REDES SOCIALES */
+
+.contact-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 10px;
+}
+
+.contact-socials a {
+    color: #F2EDE8;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.contact-socials a:hover {
+    color: #C8B0E8;
+}
+
+
+/* =================================
+   CONTACTO - MÓVIL
+================================= */
+
+@media screen and (max-width: 700px) {
+
+    .contact-section {
+        min-height: 65vh;
+        padding: 65px 25px;
+        background-position: center;
+    }
+
+    .contact-content {
+        width: 100%;
+    }
+
+    .contact-heading {
+        font-size: 42px;
+    }
+
+    .contact-socials {
+        gap: 16px;
+    }
+
+}
+
