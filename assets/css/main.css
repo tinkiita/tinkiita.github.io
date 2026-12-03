@@ -4678,6 +4678,8 @@ input, select, textarea {
 }
 
 .portfolio-heading {
+    font-family: 'MadeTommy', sans-serif;
+    font-weight: 900;
     text-align: center;
     color: #fff;
     font-size: 2.5em;
