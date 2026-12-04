@@ -4280,11 +4280,24 @@ input, select, textarea {
 .games-arrow:active {
     transform: scale(0.9);
 }
-/* =================================
-   MÓVIL: CUATRO JUEGOS EN VERTICAL
-================================= */
+/* =========================================
+   TABLET: DOS JUEGOS VISIBLES
+========================================= */
 
-@media screen and (max-width: 700px) {
+@media screen and (max-width: 900px) {
+
+    .games-track {
+        grid-auto-columns: calc((100% - 20px) / 2);
+    }
+
+}
+
+
+/* =========================================
+   MÓVIL: JUEGOS EN VERTICAL
+========================================= */
+
+@media screen and (max-width: 600px) {
 
     .games-section {
         padding: 55px 0;
@@ -4298,19 +4311,23 @@ input, select, textarea {
         display: block;
     }
 
-    .games-arrow {
+    /* Ocultar las flechas generales del carrusel */
+    .games-carousel > .games-arrow {
         display: none;
     }
 
+    /* Colocar todos los juegos uno debajo de otro */
     .games-track {
         display: flex;
         flex-direction: column;
         gap: 45px;
         overflow: visible;
+        scroll-snap-type: none;
     }
 
     .game-card {
         width: 100%;
+        flex: none;
     }
 
     .game-title {
@@ -4322,8 +4339,8 @@ input, select, textarea {
         width: 100%;
         aspect-ratio: 16 / 9;
     }
-}
 
+}
 
 /* Flechas superpuestas en las imágenes de MIS JUEGOS */
 .game-image-wrapper {
