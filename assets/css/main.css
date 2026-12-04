@@ -4280,24 +4280,103 @@ input, select, textarea {
 .games-arrow:active {
     transform: scale(0.9);
 }
+
 /* =========================================
-   TABLET: DOS JUEGOS VISIBLES
+   MIS JUEGOS - CARRUSEL RESPONSIVE
 ========================================= */
 
-@media screen and (max-width: 900px) {
+/* ORDENADOR: 3 JUEGOS EN HORIZONTAL */
 
-    .games-track {
-        grid-auto-columns: calc((100% - 20px) / 2);
+.games-carousel {
+    display: grid !important;
+    grid-template-columns: 45px minmax(0, 1fr) 45px !important;
+    align-items: center !important;
+    gap: 15px !important;
+}
+
+.games-track {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 20px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+
+    scrollbar-width: none;
+}
+
+.games-track::-webkit-scrollbar {
+    display: none;
+}
+
+.game-card {
+    flex: 0 0 calc((100% - 40px) / 3) !important;
+    width: calc((100% - 40px) / 3) !important;
+    min-width: 0 !important;
+
+    text-align: center;
+    scroll-snap-align: start;
+}
+
+/* FLECHAS GENERALES */
+
+.games-carousel > .games-arrow {
+    display: flex !important;
+    position: static !important;
+    align-self: center;
+    justify-self: center;
+}
+
+
+/* =========================================
+   TABLET: 2 JUEGOS EN HORIZONTAL
+========================================= */
+
+@media screen and (max-width: 900px) and (min-width: 601px) {
+
+    .game-card {
+        flex-basis: calc((100% - 20px) / 2) !important;
+        width: calc((100% - 20px) / 2) !important;
     }
 
 }
 
 
 /* =========================================
-   MÓVIL: JUEGOS EN VERTICAL
+   MÓVIL: TODOS LOS JUEGOS EN VERTICAL
 ========================================= */
 
 @media screen and (max-width: 600px) {
+
+    .games-carousel {
+        display: block !important;
+    }
+
+    .games-carousel > .games-arrow {
+        display: none !important;
+    }
+
+    .games-track {
+        display: flex !important;
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        gap: 45px !important;
+
+        overflow: visible !important;
+        scroll-snap-type: none !important;
+    }
+
+    .game-card {
+        flex: 0 0 auto !important;
+        width: 100% !important;
+    }
 
     .games-section {
         padding: 55px 0;
@@ -4305,29 +4384,6 @@ input, select, textarea {
 
     .games-heading {
         margin-bottom: 30px;
-    }
-
-    .games-carousel {
-        display: block;
-    }
-
-    /* Ocultar las flechas generales del carrusel */
-    .games-carousel > .games-arrow {
-        display: none;
-    }
-
-    /* Colocar todos los juegos uno debajo de otro */
-    .games-track {
-        display: flex;
-        flex-direction: column;
-        gap: 45px;
-        overflow: visible;
-        scroll-snap-type: none;
-    }
-
-    .game-card {
-        width: 100%;
-        flex: none;
     }
 
     .game-title {
@@ -4341,72 +4397,6 @@ input, select, textarea {
     }
 
 }
-
-/* Flechas superpuestas en las imágenes de MIS JUEGOS */
-.game-image-wrapper {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
-    border-radius: 9px;
-}
-
-.game-image-wrapper .game-image {
-    width: 100%;
-    display: block;
-}
-
-.game-image-prev,
-.game-image-next {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 2;
-    width: 38px;
-    height: 38px;
-    min-width: 38px;
-    padding: 0;
-    aspect-ratio: 1 / 1;
-    border: none;
-    border-radius: 50%;
-    box-sizing: border-box;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: rgba(55, 55, 55, 0.72);
-    color: #ffffff;
-    font-size: 16px;
-    cursor: pointer;
-    line-height: 1;
-    transition: background 0.2s ease, transform 0.15s ease;
-}
-
-.game-image-prev { left: 12px; }
-.game-image-next { right: 12px; }
-
-.game-image-prev:hover,
-.game-image-next:hover {
-    background: rgba(35, 35, 35, 0.9);
-    color: #ffffff;
-    transform: translateY(-50%) scale(1.12);
-}
-
-.game-image-prev:active,
-.game-image-next:active {
-    transform: translateY(-50%) scale(0.88);
-}
-
-.game-arrow:hover {
-    background: #BC0D72;
-    transform: translateY(-50%) scale(1.1);
-}
-
-/* En móvil se mantienen ocultas */
-@media screen and (max-width: 700px) {
-    .game-arrow {
-        display: none;
-    }
-}
-
 
 /* =========================================
    MI PORTFOLIO
