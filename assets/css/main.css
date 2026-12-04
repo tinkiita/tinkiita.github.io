@@ -4671,7 +4671,6 @@ input, select, textarea {
     display: flex;
 }
 
-/* Quitar espacio entre Portfolio y Contacto */
 #portfolio {
     margin-bottom: 0 !important;
     padding-bottom: 0 !important;
@@ -4679,6 +4678,8 @@ input, select, textarea {
 
 #contacto {
     margin-top: 0 !important;
+    padding-top: 3em !important;
+    background-color: #1e3a8a; /* Sustituye por el azul exacto de tu web */
 }
 #portfolio .portfolio-container {
     margin-bottom: 0;
