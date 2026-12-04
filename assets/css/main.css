@@ -4249,23 +4249,29 @@ input, select, textarea {
 /* FLECHAS LATERALES DEL CARRUSEL */
 
 .games-arrow {
-    width: 42px;
-    height: 42px;
-    min-width: 42px;
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    max-width: 42px !important;
+
     border: none;
-    border-radius: 50%;
+    border-radius: 50% !important;
     aspect-ratio: 1 / 1;
-    padding: 0;
+    padding: 0 !important;
     line-height: 1;
     box-sizing: border-box;
+
     justify-self: center;
     flex-shrink: 0;
+
     background: #092F55;
     color: #ffffff;
     font-size: 20px;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     cursor: pointer;
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
     transition: all 0.25s ease;
@@ -4280,9 +4286,6 @@ input, select, textarea {
 .games-arrow:active {
     transform: scale(0.9);
 }
-
-
-
 
 
 /* =========================================
