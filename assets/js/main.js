@@ -74,94 +74,45 @@ jQuery(function($) {
         return;
     }
 
-    // ==========================================
-    // 1. CARRUSEL GENERAL DE JUEGOS
-    // ==========================================
+   
+// ==========================================
+// 1. CARRUSEL GENERAL DE JUEGOS
+// ==========================================
 
-    function moveCarousel(direction) {
+function moveCarousel(direction) {
 
-        var $firstCard = $track.find('.game-card').first();
+    // No mover el carrusel en móvil.
+    if (window.innerWidth <= 700) return;
 
-        if (!$firstCard.length) return;
+    var track = $track[0];
+    var firstCard = track.querySelector('.game-card');
 
-        var cardWidth = $firstCard.outerWidth();
-        var gap = parseFloat($track.css('column-gap')) || 0;
+    if (!firstCard) return;
 
-        $track[0].scrollBy({
-            left: direction * (cardWidth + gap),
-            behavior: 'smooth'
-        });
-    }
+    // Ancho real de una tarjeta.
+    var cardWidth = firstCard.getBoundingClientRect().width;
 
-    $('.games-next').on('click', function() {
-        moveCarousel(1);
+    // Espacio real entre tarjetas.
+    var styles = window.getComputedStyle(track);
+    var gap = parseFloat(styles.columnGap) || 0;
+
+    // Desplazamiento de una tarjeta.
+    var distance = cardWidth + gap;
+
+    track.scrollBy({
+        left: direction * distance,
+        behavior: 'smooth'
     });
+}
 
-    $('.games-prev').on('click', function() {
-        moveCarousel(-1);
-    });
+// Flecha derecha.
+$('.games-next').on('click', function(event) {
+    event.preventDefault();
+    moveCarousel(1);
+});
 
-
-    // ==========================================
-    // 2. GALERÍAS INDIVIDUALES
-    // ==========================================
-
-    $('.game-image-wrapper').each(function() {
-
-        var $wrapper = $(this);
-        var images = [];
-
-        try {
-            images = JSON.parse(
-                $wrapper.attr('data-images') || '[]'
-            );
-        } catch (error) {
-            console.error('Error al leer las imágenes:', error);
-        }
-
-        var $img = $wrapper.find('.game-image').first();
-
-        if (!images.length) {
-            images = [$img.attr('src')];
-        }
-
-        var currentIndex = images.indexOf($img.attr('src'));
-
-        if (currentIndex < 0) {
-            currentIndex = 0;
-            $img.attr('src', images[0]);
-        }
-
-        var $leftArrow = $wrapper.find('.game-image-prev');
-        var $rightArrow = $wrapper.find('.game-image-next');
-
-        // Ocultar flechas si solo hay una imagen.
-        if (images.length <= 1) {
-            $leftArrow.hide();
-            $rightArrow.hide();
-        }
-
-        function showImage(index) {
-
-            currentIndex = (index + images.length) % images.length;
-
-            $img.attr('src', images[currentIndex]);
-        }
-
-        $leftArrow.on('click', function(event) {
-            event.preventDefault();
-            event.stopPropagation();
-
-            showImage(currentIndex - 1);
-        });
-
-        $rightArrow.on('click', function(event) {
-            event.preventDefault();
-            event.stopPropagation();
-
-            showImage(currentIndex + 1);
-        });
-
-    });
-
+// Flecha izquierda.
+$('.games-prev').on('click', function(event) {
+    event.preventDefault();
+    moveCarousel(-1);
 });
