@@ -242,3 +242,45 @@ jQuery(function($) {
     });
 
 });
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    const track = document.querySelector('.games-track');
+    const nextButton = document.querySelector('.games-next');
+    const prevButton = document.querySelector('.games-prev');
+
+    // Comprobar que existen los elementos
+    if (!track || !nextButton || !prevButton) {
+        return;
+    }
+
+    // Calcular cuánto debe desplazarse el carrusel
+    function moveCarousel(direction) {
+
+        const firstCard = track.querySelector('.game-card');
+
+        if (!firstCard) return;
+
+        const cardWidth = firstCard.getBoundingClientRect().width;
+
+        const styles = window.getComputedStyle(track);
+        const gap = parseFloat(styles.columnGap) || 0;
+
+        track.scrollBy({
+            left: direction * (cardWidth + gap),
+            behavior: 'smooth'
+        });
+
+    }
+
+    // Flecha derecha
+    nextButton.addEventListener('click', function () {
+        moveCarousel(1);
+    });
+
+    // Flecha izquierda
+    prevButton.addEventListener('click', function () {
+        moveCarousel(-1);
+    });
+
+});
