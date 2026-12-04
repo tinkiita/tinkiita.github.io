@@ -4741,18 +4741,74 @@ input, select, textarea {
         0 8px 22px rgba(0, 0, 0, 0.4);
 }
 
-.portfolio-section {
-    margin-bottom: 0 !important;
-    border-bottom: none !important;
+/* CARRUSEL DE JUEGOS */
+.games-carousel {
+    display: grid !important;
+    grid-template-columns: 45px minmax(0, 1fr) 45px !important;
+    align-items: center !important;
+    gap: 15px !important;
 }
 
-.contact-section {
-    margin-top: 0 !important;
-    border-top: none !important;
-}
 .games-track {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
     gap: 20px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.games-track::-webkit-scrollbar {
+    display: none;
+}
+
+.game-card {
+    flex: 0 0 calc((100% - 40px) / 3) !important;
+    width: calc((100% - 40px) / 3) !important;
+    min-width: 0 !important;
+    scroll-snap-align: start;
+}
+
+.games-carousel > .games-arrow {
+    display: flex !important;
+    position: static !important;
+    align-self: center;
+    justify-self: center;
+}
+
+/* TABLET: 2 JUEGOS */
+@media screen and (max-width: 900px) and (min-width: 601px) {
+    .game-card {
+        flex-basis: calc((100% - 20px) / 2) !important;
+        width: calc((100% - 20px) / 2) !important;
+    }
+}
+
+/* MÓVIL: UNO DEBAJO DE OTRO */
+@media screen and (max-width: 600px) {
+    .games-carousel {
+        display: block !important;
+    }
+
+    .games-carousel > .games-arrow {
+        display: none !important;
+    }
+
+    .games-track {
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        overflow: visible !important;
+        gap: 35px !important;
+        scroll-snap-type: none !important;
+    }
+
+    .game-card {
+        flex: 0 0 auto !important;
+        width: 100% !important;
+    }
 }
