@@ -4281,23 +4281,41 @@ input, select, textarea {
     transform: scale(0.9);
 }
 
+
 /* =========================================
    MIS JUEGOS - CARRUSEL RESPONSIVE
 ========================================= */
 
-/* ORDENADOR: 3 JUEGOS EN HORIZONTAL */
+/* CONTENEDOR GENERAL */
+
+.games-section {
+    overflow: hidden;
+}
+
+.games-container {
+    width: 92%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* CARRUSEL Y FLECHAS */
 
 .games-carousel {
     display: grid !important;
     grid-template-columns: 45px minmax(0, 1fr) 45px !important;
-    align-items: center !important;
-    gap: 15px !important;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    min-width: 0;
 }
+
+/* CARRUSEL HORIZONTAL */
 
 .games-track {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
+
     gap: 20px !important;
 
     width: 100% !important;
@@ -4308,20 +4326,29 @@ input, select, textarea {
 
     scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
-
     scrollbar-width: none;
+
+    box-sizing: border-box;
 }
 
 .games-track::-webkit-scrollbar {
     display: none;
 }
 
-.game-card {
+/* TARJETAS: 3 JUEGOS EN ORDENADOR */
+
+.games-track .game-card {
+    display: block;
+
     flex: 0 0 calc((100% - 40px) / 3) !important;
+
     width: calc((100% - 40px) / 3) !important;
     min-width: 0 !important;
+    max-width: none !important;
 
+    box-sizing: border-box;
     text-align: center;
+
     scroll-snap-align: start;
 }
 
@@ -4329,54 +4356,33 @@ input, select, textarea {
 
 .games-carousel > .games-arrow {
     display: flex !important;
+
     position: static !important;
-    align-self: center;
+
+    width: 42px;
+    height: 42px;
+
+    align-items: center;
+    justify-content: center;
+
     justify-self: center;
+    align-self: center;
 }
 
+/* TABLET: 2 JUEGOS */
 
-/* =========================================
-   TABLET: 2 JUEGOS EN HORIZONTAL
-========================================= */
+@media screen and (max-width: 900px) and (min-width: 701px) {
 
-@media screen and (max-width: 900px) and (min-width: 601px) {
-
-    .game-card {
+    .games-track .game-card {
         flex-basis: calc((100% - 20px) / 2) !important;
         width: calc((100% - 20px) / 2) !important;
     }
 
 }
 
+/* MÓVIL: JUEGOS UNO DEBAJO DE OTRO */
 
-/* =========================================
-   MÓVIL: TODOS LOS JUEGOS EN VERTICAL
-========================================= */
-
-@media screen and (max-width: 600px) {
-
-    .games-carousel {
-        display: block !important;
-    }
-
-    .games-carousel > .games-arrow {
-        display: none !important;
-    }
-
-    .games-track {
-        display: flex !important;
-        flex-direction: column !important;
-        flex-wrap: nowrap !important;
-        gap: 45px !important;
-
-        overflow: visible !important;
-        scroll-snap-type: none !important;
-    }
-
-    .game-card {
-        flex: 0 0 auto !important;
-        width: 100% !important;
-    }
+@media screen and (max-width: 700px) {
 
     .games-section {
         padding: 55px 0;
@@ -4384,6 +4390,40 @@ input, select, textarea {
 
     .games-heading {
         margin-bottom: 30px;
+    }
+
+    .games-carousel {
+        display: block !important;
+    }
+
+    /* Ocultar flechas generales */
+
+    .games-carousel > .games-arrow {
+        display: none !important;
+    }
+
+    /* Distribución vertical */
+
+    .games-track {
+        display: flex !important;
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+
+        gap: 45px !important;
+
+        width: 100% !important;
+
+        overflow: visible !important;
+
+        scroll-snap-type: none !important;
+    }
+
+    .games-track .game-card {
+        flex: 0 0 auto !important;
+
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
     }
 
     .game-title {
@@ -4397,6 +4437,7 @@ input, select, textarea {
     }
 
 }
+
 
 /* =========================================
    MI PORTFOLIO
