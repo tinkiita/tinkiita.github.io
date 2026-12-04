@@ -4750,3 +4750,9 @@ input, select, textarea {
     margin-top: 0 !important;
     border-top: none !important;
 }
+.games-track {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 20px !important;
+}
