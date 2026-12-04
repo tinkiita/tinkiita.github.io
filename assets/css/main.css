@@ -4751,3 +4751,15 @@ input, select, textarea {
         padding: 55px 0;
     }
 }
+/* FRANJA AZUL ENTRE PORTFOLIO Y CONTACTO */
+
+#portfolio {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    border-bottom: 50px solid #1e3a8a;
+}
+
+#contacto {
+    margin-top: 0 !important;
+    padding-top: 3em !important;
+}
