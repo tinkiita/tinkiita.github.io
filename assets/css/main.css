@@ -4505,3 +4505,23 @@ input, select, textarea {
     margin-top: 0 !important;
     padding-top: 3em !important;
 }
+/* ==========================================
+   BOTÓN DE CAMBIO DE IDIOMA
+========================================== */
+
+#language-toggle {
+    background: transparent;
+    border: none;
+    color: inherit;
+    font: inherit;
+    font-weight: inherit;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.2s ease;
+}
+
+/* Efecto hover */
+#language-toggle:hover {
+    color: #e97770;
+}
