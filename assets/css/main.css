@@ -4506,29 +4506,31 @@ input, select, textarea {
     padding-top: 3em !important;
 }
 
-/* ==========================================
-   BOTÓN DE IDIOMA
-========================================== */
+/* BOTÓN DE IDIOMA EN LA NAVEGACIÓN */
 
-.language-switch {
+#nav ul {
     display: flex;
-    align-items: center;
-    justify-content: center;
+    align-items: stretch;
 }
 
-#language-toggle {
+#nav ul li.language-nav-item {
+    margin-left: auto;
+}
+
+#nav ul li.language-nav-item button {
     display: block;
-    padding: 22px 10px;
+    height: 100%;
+    padding: 22px 18px;
 
     font-family: 'MadeTommy', sans-serif;
     font-weight: 900;
     font-size: 1em;
 
     color: #F2EDE8 !important;
+    cursor: pointer;
 
     border: 1px solid transparent !important;
     border-radius: 0;
-    cursor: pointer;
 
     background:
         linear-gradient(#080808, #080808) padding-box,
@@ -4543,17 +4545,10 @@ input, select, textarea {
     transition: all 0.3s ease;
 }
 
-#language-toggle:hover {
+#nav ul li.language-nav-item button:hover {
     background: #98C0C0 !important;
     color: #000000 !important;
-
     transform: scale(1.04);
-    position: relative;
-    z-index: 1;
-
-    box-shadow:
-        0 0 8px #678787,
-        0 0 18px rgba(200, 176, 232, 0.7);
-
-    text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 8px #678787,
+                0 0 18px rgba(200, 176, 232, 0.7);
 }
