@@ -189,7 +189,7 @@ jQuery(function($) {
 
         });
 
-        $toggle.text(language === 'en' ? 'ES' : 'EN');
+        $toggle.text(language === 'en' ? 'ESPAÑOL' : 'ENGLISH');
 
         $('html').attr('lang', language);
 
