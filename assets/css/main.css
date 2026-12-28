@@ -4582,4 +4582,20 @@ input, select, textarea {
     border-top: 50px solid #092F55 !important;
     border-bottom: 50px solid #092F55 !important;
 }
+/* ELIMINAR FRANJAS NARANJAS Y CONSERVAR LAS AZULES */
+#mis-juegos,
+#portfolio {
+    border-left: none !important;
+    border-right: none !important;
+    border-color: #092F55 !important;
+    box-shadow: none !important;
+}
 
+#mis-juegos::before,
+#mis-juegos::after,
+#portfolio::before,
+#portfolio::after {
+    border: none !important;
+    box-shadow: none !important;
+    background: none !important;
+}
