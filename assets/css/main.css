@@ -4554,3 +4554,16 @@ input, select, textarea {
         0 0 8px #678787,
         0 0 18px rgba(200, 176, 232, 0.7);
 }
+
+/* FRANJAS AZULES ENTRE SECCIONES */
+
+/* Separación entre Sobre mí y Juegos */
+#juegos {
+    border-top: 50px solid #092F55 !important;
+}
+
+/* Separación entre Juegos y Portfolio */
+#portfolio {
+    border-top: 50px solid #092F55 !important;
+    border-bottom: 50px solid #092F55 !important;
+}
