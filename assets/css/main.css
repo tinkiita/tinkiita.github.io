@@ -4506,52 +4506,51 @@ input, select, textarea {
     padding-top: 3em !important;
 }
 
-/* ==========================================
-   BOTÓN DE IDIOMA EN LA NAVEGACIÓN
-========================================== */
-
-#nav ul {
-    display: flex;
-    align-items: stretch;
-}
+/* BOTÓN DE IDIOMA */
 
 #nav ul li.language-nav-item {
     margin-left: auto;
-    display: flex;
-    align-items: stretch;
 }
 
 #nav ul li.language-nav-item button {
     display: block;
     width: 100%;
     height: 100%;
-    padding: 22px 25px;
+    padding: 22px 10px;
 
     font-family: 'MadeTommy', sans-serif;
     font-weight: 900;
     font-size: 1em;
-    line-height: normal;
 
-    color: #080808 !important;
+    color: #000000 !important;
 
-    border: 1px solid #C8B0E8 !important;
+    border: 1px solid transparent !important;
     border-radius: 0;
     cursor: pointer;
 
-    background: #C8B0E8 !important;
+    background:
+        linear-gradient(#FFFFFF, #FFFFFF) padding-box,
+        linear-gradient(
+            135deg,
+            #FF0000,
+            #BC0D72,
+            #C8B0E8,
+            #FF0000
+        ) border-box !important;
 
     transition: all 0.3s ease;
 }
 
-/* Efecto al pasar el ratón */
+/* HOVER */
 #nav ul li.language-nav-item button:hover {
-    background: #BC0D72 !important;
-    border-color: #BC0D72 !important;
-    color: #F2EDE8 !important;
+    background: #98C0C0 !important;
+    color: #000000 !important;
 
     transform: scale(1.04);
+    position: relative;
+    z-index: 1;
 
     box-shadow:
-        0 0 8px rgba(188, 13, 114, 0.6),
-        0 0 18px rgba(200, 176, 232, 0.5);
+        0 0 8px #678787,
+        0 0 18px rgba(200, 176, 232, 0.7);
 }
