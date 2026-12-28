@@ -4567,3 +4567,19 @@ input, select, textarea {
     border-top: 50px solid #092F55 !important;
     border-bottom: 50px solid #092F55 !important;
 }
+
+/* =================================
+   SEPARADORES AZULES ENTRE SECCIONES
+   ================================= */
+
+/* Sobre mí → Mis juegos */
+#mis-juegos {
+    border-top: 50px solid #092F55 !important;
+}
+
+/* Mis juegos → Portfolio */
+#portfolio {
+    border-top: 50px solid #092F55 !important;
+    border-bottom: 50px solid #092F55 !important;
+}
+
