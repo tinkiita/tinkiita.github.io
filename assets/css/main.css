@@ -4599,3 +4599,8 @@ input, select, textarea {
     box-shadow: none !important;
     background: none !important;
 }
+/* Sustituir el fondo salmón por azul marino */
+#header-wrapper {
+    background-image: none !important;
+    background-color: #092F55 !important;
+}
