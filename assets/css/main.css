@@ -4506,7 +4506,7 @@ input, select, textarea {
     padding-top: 3em !important;
 }
 
-/* BOTÓN DE IDIOMA */
+
 
 #nav ul li.language-nav-item {
     margin-left: auto;
@@ -4541,7 +4541,6 @@ input, select, textarea {
     transition: all 0.3s ease;
 }
 
-/* HOVER */
 #nav ul li.language-nav-item button:hover {
     background: #98C0C0 !important;
     color: #000000 !important;
@@ -4555,34 +4554,24 @@ input, select, textarea {
         0 0 18px rgba(200, 176, 232, 0.7);
 }
 
-/* FRANJAS AZULES ENTRE SECCIONES */
-
-/* Separación entre Sobre mí y Juegos */
 #juegos {
     border-top: 50px solid #092F55 !important;
 }
 
-/* Separación entre Juegos y Portfolio */
 #portfolio {
     border-top: 50px solid #092F55 !important;
     border-bottom: 50px solid #092F55 !important;
 }
 
-/* =================================
-   SEPARADORES AZULES ENTRE SECCIONES
-   ================================= */
-
-/* Sobre mí → Mis juegos */
 #mis-juegos {
     border-top: 50px solid #092F55 !important;
 }
 
-/* Mis juegos → Portfolio */
 #portfolio {
     border-top: 50px solid #092F55 !important;
-    border-bottom: 50px solid #092F55 !important;
+    border-bottom: 50px solid #FFFFFF !important;
 }
-/* ELIMINAR FRANJAS NARANJAS Y CONSERVAR LAS AZULES */
+
 #mis-juegos,
 #portfolio {
     border-left: none !important;
@@ -4599,7 +4588,7 @@ input, select, textarea {
     box-shadow: none !important;
     background: none !important;
 }
-/* Sustituir el fondo salmón por azul marino */
+
 #header-wrapper {
     background-image: none !important;
     background-color: #092F55 !important;
