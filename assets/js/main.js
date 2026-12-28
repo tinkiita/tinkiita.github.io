@@ -165,3 +165,46 @@ jQuery(function($) {
     });
 
 });
+
+jQuery(function($) {
+
+    var $toggle = $('#language-toggle');
+
+    if (!$toggle.length) {
+        return;
+    }
+
+    var currentLanguage = 'en';
+
+    function changeLanguage(language) {
+
+        currentLanguage = language;
+
+        $('[data-en][data-es]').each(function() {
+
+            var $element = $(this);
+            var translation = $element.attr('data-' + language);
+
+            $element.html(translation);
+
+        });
+
+        $toggle.text(language === 'en' ? 'ES' : 'EN');
+
+        $('html').attr('lang', language);
+
+    }
+
+    changeLanguage('en');
+
+    $toggle.on('click', function(event) {
+
+        event.preventDefault();
+
+        changeLanguage(
+            currentLanguage === 'en' ? 'es' : 'en'
+        );
+
+    });
+
+});
